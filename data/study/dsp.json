@@ -613,7 +613,47 @@
    "term": "מועד ב",
    "url": "https://drive.google.com/file/d/1MoH-DqEIYwI5cfcTL3BnWmcrwH9DLdWG/view?usp=drivesdk",
    "has_solution": true,
-   "questions": []
+   "questions": [
+    {
+     "num": "1",
+     "description": "",
+     "topics": [
+      "t5",
+      "t6",
+      "t7"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "2",
+     "description": "",
+     "topics": [
+      "t1",
+      "t2",
+      "t3"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "3",
+     "description": "",
+     "topics": [
+      "t5",
+      "t6",
+      "t7"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "4",
+     "description": "",
+     "topics": [
+      "t6",
+      "t9"
+     ],
+     "difficulty": 3
+    }
+   ]
   },
   {
    "title": "מועד ב׳ סמסטר ב׳ 2026 (אליה נחמני) + פתרון",
