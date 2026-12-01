@@ -1,0 +1,220 @@
+[
+ {
+  "file": "Q1_s1.webp",
+  "question": 1,
+  "page": 19,
+  "bbox": [
+   0.167,
+   0.1305,
+   0.8593,
+   0.359
+  ],
+  "skew_deg": 0.0,
+  "role": "SUB",
+  "sub": "א",
+  "order": 1,
+  "needs_review": false
+ },
+ {
+  "file": "Q1_s2.webp",
+  "question": 1,
+  "page": 19,
+  "bbox": [
+   0.167,
+   0.359,
+   0.8593,
+   0.488
+  ],
+  "skew_deg": 0.0,
+  "role": "SUB",
+  "sub": "ב",
+  "order": 2,
+  "needs_review": false
+ },
+ {
+  "file": "Q1_stem1.webp",
+  "question": 1,
+  "page": 19,
+  "bbox": [
+   0.167,
+   0.0723,
+   0.8593,
+   0.1103
+  ],
+  "skew_deg": 0.0,
+  "role": "STEM",
+  "order": 0,
+  "needs_review": false
+ },
+ {
+  "file": "Q1_stem2.webp",
+  "question": 1,
+  "page": 19,
+  "bbox": [
+   0.2451,
+   0.2821,
+   0.7989,
+   0.359
+  ],
+  "skew_deg": 0.0,
+  "role": "FIGURE",
+  "order": 1,
+  "needs_review": false
+ },
+ {
+  "file": "Q2_s1.webp",
+  "question": 2,
+  "page": 20,
+  "bbox": [
+   0.1681,
+   0.5012,
+   0.8593,
+   0.6309
+  ],
+  "skew_deg": 0.0,
+  "role": "SUB",
+  "sub": "א",
+  "order": 1,
+  "needs_review": true
+ },
+ {
+  "file": "Q2_s2.webp",
+  "question": 2,
+  "page": 20,
+  "bbox": [
+   0.1681,
+   0.6387,
+   0.8593,
+   0.742
+  ],
+  "skew_deg": 0.0,
+  "role": "SUB",
+  "sub": "ב",
+  "order": 2,
+  "needs_review": true
+ },
+ {
+  "file": "Q2_stem1.webp",
+  "question": 2,
+  "page": 20,
+  "bbox": [
+   0.167,
+   0.0723,
+   0.8593,
+   0.3046
+  ],
+  "skew_deg": 0.0,
+  "role": "STEM",
+  "order": 0,
+  "needs_review": false
+ },
+ {
+  "file": "Q2_stem2.webp",
+  "question": 2,
+  "page": 20,
+  "bbox": [
+   0.289,
+   0.3015,
+   0.7385,
+   0.4716
+  ],
+  "skew_deg": 0.0,
+  "role": "FIGURE",
+  "order": 1,
+  "needs_review": false
+ },
+ {
+  "file": "Q3_s1.webp",
+  "question": 3,
+  "page": 21,
+  "bbox": [
+   0.1681,
+   0.2984,
+   0.8593,
+   0.4149
+  ],
+  "skew_deg": 0.0,
+  "role": "SUB",
+  "sub": "א",
+  "order": 1,
+  "needs_review": false
+ },
+ {
+  "file": "Q3_s2.webp",
+  "question": 3,
+  "page": 21,
+  "bbox": [
+   0.1681,
+   0.4149,
+   0.8593,
+   0.5113
+  ],
+  "skew_deg": 0.0,
+  "role": "SUB",
+  "sub": "ב",
+  "order": 2,
+  "needs_review": false
+ },
+ {
+  "file": "Q3_stem1.webp",
+  "question": 3,
+  "page": 21,
+  "bbox": [
+   0.167,
+   0.1267,
+   0.8593,
+   0.289
+  ],
+  "skew_deg": 0.0,
+  "role": "STEM",
+  "order": 0,
+  "needs_review": false
+ },
+ {
+  "file": "Q4_s1.webp",
+  "question": 4,
+  "page": 22,
+  "bbox": [
+   0.1681,
+   0.5253,
+   0.8593,
+   0.5773
+  ],
+  "skew_deg": 0.0,
+  "role": "SUB",
+  "sub": "א",
+  "order": 1,
+  "needs_review": false
+ },
+ {
+  "file": "Q4_s2.webp",
+  "question": 4,
+  "page": 22,
+  "bbox": [
+   0.1681,
+   0.5773,
+   0.8593,
+   0.7514
+  ],
+  "skew_deg": 0.0,
+  "role": "SUB",
+  "sub": "ב",
+  "order": 2,
+  "needs_review": false
+ },
+ {
+  "file": "Q4_stem1.webp",
+  "question": 4,
+  "page": 22,
+  "bbox": [
+   0.167,
+   0.0723,
+   0.8593,
+   0.5066
+  ],
+  "skew_deg": 0.0,
+  "role": "STEM",
+  "order": 0,
+  "needs_review": false
+ }
+]
