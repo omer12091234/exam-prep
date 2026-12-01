@@ -605,7 +605,27 @@
    "term": "מועד א",
    "url": "https://drive.google.com/file/d/1RbCwRddSFjgJOToWvKcmCNnLPwKYnOD0/view?usp=drivesdk",
    "has_solution": true,
-   "questions": []
+   "questions": [
+    {
+     "num": "1",
+     "description": "",
+     "topics": [
+      "t2",
+      "t3",
+      "t4"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "2",
+     "description": "",
+     "topics": [
+      "t11",
+      "t5"
+     ],
+     "difficulty": 3
+    }
+   ]
   },
   {
    "title": "מועד ב׳ חורף 2025 (ביליק, 13/03/2025) + פתרון",
