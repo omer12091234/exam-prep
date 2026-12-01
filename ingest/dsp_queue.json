@@ -205,9 +205,10 @@
  },
  {
   "key": "d35",
-  "title": "מועד א׳ חורף 2025 (ביליק, 20/02/2025) – שוחזר מתוך פתרון סטודנט סרוק (ציון 98), ללא נוסח השאלות",
-  "file_id": "1zbXwPzkBEdnRToQv5r3qlQpAZLo811Ke",
-  "questions_in_index": 11
+  "title": "מועד א׳ חורף 2025 (ביליק, 20/02/2025) + פתרון",
+  "file_id": "1qrAdBGpJzab5-bHxK2_Ww7-aI2a6Hoiu",
+  "questions_in_index": 11,
+  "solution_file_id": "1UTeMbJT_eGn2t_ccOmqslwKJEVTtLq_Q"
  },
  {
   "key": "d36",
@@ -514,5 +515,40 @@
   "title": "מועד ב׳ סמסטר א׳ 2004 (בועז רפאלי, 24/02/2004) + פתרון בכתב יד – מתוך קובץ הארכיון 2003-4 (עמ׳ 13)",
   "file_id": "1OCOLdO6hLJuyue8SzE4Qc71T7MHv7jzZ",
   "questions_in_index": 7
+ },
+ {
+  "key": "d87",
+  "title": "מועד א׳ סמסטר ב׳ 2026 + פתרון",
+  "file_id": "1p0VCYijNxxW1l_liqNftzquajVX28WYS",
+  "solution_file_id": "1djRaFssoT3bbfgSloN9By501MAsZreQr",
+  "questions_in_index": 0
+ },
+ {
+  "key": "d88",
+  "title": "מועד ב׳ סמסטר ב׳ 2026 + פתרון",
+  "file_id": "14B1fkLwORwCcYT1zZPt6XlDcWoUgz8rC",
+  "solution_file_id": "1TlRCCNu721-2oTGPD7GbZLNGJ1WywcBY",
+  "questions_in_index": 0
+ },
+ {
+  "key": "d89",
+  "title": "מועד ב׳ חורף 2025 (ביליק, 13/03/2025) + פתרון",
+  "file_id": "1MoH-DqEIYwI5cfcTL3BnWmcrwH9DLdWG",
+  "solution_file_id": "1Ts468jUAo8fdCuBVksjDpfPdVJZfvVnU",
+  "questions_in_index": 0
+ },
+ {
+  "key": "d90",
+  "title": "מועד א׳ סמסטר ב׳ 2025 + פתרון",
+  "file_id": "1RbCwRddSFjgJOToWvKcmCNnLPwKYnOD0",
+  "solution_file_id": "1RbCwRddSFjgJOToWvKcmCNnLPwKYnOD0",
+  "questions_in_index": 0
+ },
+ {
+  "key": "d91",
+  "title": "מועד ב׳ סמסטר ב׳ 2025 + פתרון",
+  "file_id": "16t_5iBwooiXf3VrJL6vQrZWE7caUUF5A",
+  "solution_file_id": "16t_5iBwooiXf3VrJL6vQrZWE7caUUF5A",
+  "questions_in_index": 0
  }
 ]

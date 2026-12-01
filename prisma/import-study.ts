@@ -331,6 +331,24 @@ async function main() {
         create: { id: e.id, ...e.data } as never,
       });
     }
+    // An exam whose title changed in data/study gets a new id; drop the old row so it is not
+    // listed twice. Only imported exams (importKey "<slug>:<id>"), never sheets or the seed.
+    const keep = new Set(exams.map((e) => e.id));
+    const stale = await db.exam.findMany({
+      where: {
+        courseId: course.id,
+        kind: "EXAM",
+        importKey: { startsWith: `${slug}:` },
+      },
+      select: { id: true, importKey: true },
+    });
+    const drop = stale
+      .filter((e) => !e.importKey!.includes(":sheet:") && !keep.has(e.id))
+      .map((e) => e.id);
+    if (drop.length) {
+      await db.exam.deleteMany({ where: { id: { in: drop } } });
+      console.log(`${slug}: removed ${drop.length} exams no longer in data/study`);
+    }
     for (const x of detailedExams) {
       await importDetailed(db, x.examId, course.id, x.detail);
       links.push(...(await tagExam(db, { id: x.examId }, x.items, topicId)));

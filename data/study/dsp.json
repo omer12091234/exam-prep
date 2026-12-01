@@ -592,6 +592,46 @@
  ],
  "exams": [
   {
+   "title": "מועד ב׳ סמסטר ב׳ 2025 + פתרון",
+   "year": "2025",
+   "term": "מועד ב",
+   "url": "https://drive.google.com/file/d/16t_5iBwooiXf3VrJL6vQrZWE7caUUF5A/view?usp=drivesdk",
+   "has_solution": true,
+   "questions": []
+  },
+  {
+   "title": "מועד א׳ סמסטר ב׳ 2025 + פתרון",
+   "year": "2025",
+   "term": "מועד א",
+   "url": "https://drive.google.com/file/d/1RbCwRddSFjgJOToWvKcmCNnLPwKYnOD0/view?usp=drivesdk",
+   "has_solution": true,
+   "questions": []
+  },
+  {
+   "title": "מועד ב׳ חורף 2025 (ביליק, 13/03/2025) + פתרון",
+   "year": "2025",
+   "term": "מועד ב",
+   "url": "https://drive.google.com/file/d/1MoH-DqEIYwI5cfcTL3BnWmcrwH9DLdWG/view?usp=drivesdk",
+   "has_solution": true,
+   "questions": []
+  },
+  {
+   "title": "מועד ב׳ סמסטר ב׳ 2026 + פתרון",
+   "year": "2026",
+   "term": "מועד ב",
+   "url": "https://drive.google.com/file/d/14B1fkLwORwCcYT1zZPt6XlDcWoUgz8rC/view?usp=drivesdk",
+   "has_solution": true,
+   "questions": []
+  },
+  {
+   "title": "מועד א׳ סמסטר ב׳ 2026 + פתרון",
+   "year": "2026",
+   "term": "מועד א",
+   "url": "https://drive.google.com/file/d/1p0VCYijNxxW1l_liqNftzquajVX28WYS/view?usp=drivesdk",
+   "has_solution": true,
+   "questions": []
+  },
+  {
    "title": "מועד א׳ חורף 2026 (ביליק)",
    "year": "2026",
    "term": "מועד א",
@@ -2412,10 +2452,10 @@
    ]
   },
   {
-   "title": "מועד א׳ חורף 2025 (ביליק, 20/02/2025) – שוחזר מתוך פתרון סטודנט סרוק (ציון 98), ללא נוסח השאלות",
+   "title": "מועד א׳ חורף 2025 (ביליק, 20/02/2025) + פתרון",
    "year": "2025",
    "term": "מועד א",
-   "url": "https://drive.google.com/file/d/1zbXwPzkBEdnRToQv5r3qlQpAZLo811Ke/view",
+   "url": "https://drive.google.com/file/d/1qrAdBGpJzab5-bHxK2_Ww7-aI2a6Hoiu/view?usp=drivesdk",
    "has_solution": true,
    "questions": [
     {
