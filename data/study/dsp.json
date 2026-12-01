@@ -616,12 +616,43 @@
    "questions": []
   },
   {
-   "title": "מועד ב׳ סמסטר ב׳ 2026 + פתרון",
+   "title": "מועד ב׳ סמסטר ב׳ 2026 (אליה נחמני) + פתרון",
    "year": "2026",
    "term": "מועד ב",
    "url": "https://drive.google.com/file/d/14B1fkLwORwCcYT1zZPt6XlDcWoUgz8rC/view?usp=drivesdk",
    "has_solution": true,
-   "questions": []
+   "questions": [
+    {
+     "num": "1",
+     "description": "",
+     "topics": [
+      "t1",
+      "t2",
+      "t3",
+      "t4"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "2",
+     "description": "",
+     "topics": [
+      "t6",
+      "t7"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "3",
+     "description": "",
+     "topics": [
+      "t5",
+      "t7",
+      "t10"
+     ],
+     "difficulty": 3
+    }
+   ]
   },
   {
    "title": "מועד א׳ סמסטר ב׳ 2026 (אליה נחמני) + פתרון",
@@ -2492,8 +2523,8 @@
      "num": "1",
      "description": "",
      "topics": [
-      "t6",
-      "t7"
+      "t2",
+      "t3"
      ],
      "difficulty": 3
     },
@@ -2501,9 +2532,9 @@
      "num": "2",
      "description": "",
      "topics": [
-      "t2",
-      "t4",
-      "t3"
+      "t7",
+      "t6",
+      "t5"
      ],
      "difficulty": 3
     },
@@ -2511,8 +2542,8 @@
      "num": "3",
      "description": "",
      "topics": [
-      "t10",
       "t6",
+      "t5",
       "t7"
      ],
      "difficulty": 3

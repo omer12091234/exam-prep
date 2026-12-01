@@ -1,105 +1,39 @@
 {
  "exam": {
   "match_title": "מועד א׳ חורף 2025 (ביליק, 20/02/2025) + פתרון",
-  "drive_file_id": "1zbXwPzkBEdnRToQv5r3qlQpAZLo811Ke",
-  "source_title": "פתרון סטודנט מועד א.pdf",
-  "lecturer": "פרופ' יגאל ביליק",
+  "drive_file_id": "1qrAdBGpJzab5-bHxK2_Ww7-aI2a6Hoiu",
+  "source_title": "2025 סמסטר א מועד א.pdf",
+  "lecturer": "ד\"ר יגאל ביליק",
   "year": 2025,
   "date": "2025-02-20",
-  "notes": "**שחזור:** הקובץ (23 עמודים) הוא פתרון סטודנט סרוק בכתב יד (ציון 98) – עמוד 1 דוח משוב עם ניקוד לכל סעיף והערות הבודק, עמודים 2–3 שער ומחברת, עמודים 4–16 הפתרון עצמו (שאלות 1–4), עמודים 17–23 ריקים. **נוסח השאלות אינו בקובץ**: כל טקסט שאלה וסעיף שוחזר מתוך הפתרון ולכן מסומן לבדיקה ידנית; הניקוד לסעיפים נלקח מדוח הציון (שאלה 1: 8+8+9, שאלה 2: 6+12+12, שאלה 3: 10+10, שאלה 4: 7+10+8; כל שאלה כוללת 25/30/20/25). חלוקת סעיף 4 (א/ב/ג) והתאמת הסעיפים לניקוד הן הערכה. ה'חיתוכים' המוצגים הם קטעים מכתב ידו של הסטודנט (אין שאלון לחתוך). הפתרונות כאן נכתבו מחדש ואומתו עצמאית; במקומות שבהם הפתרון הסרוק שונה (שאלה 1ג, 2ב, 2ג, 3ב) יש הערה בפתרון. הנחות עיקריות: $W_N=e^{j2\\pi/N}$; sinc מנורמל; $X^F$ בשאלה 2 משולש בגובה 1 ובתמיכה $\\omega_m$."
+  "duration_minutes": 180,
+  "aids": "מחשבון, דף נוסחאות",
+  "notes": "נוסח השאלון המקורי (9 עמודים: שער, 4 שאלות, דף נוסחאות עזר ודף נוסחאות). המסמך מציין את הקורס 361.1.3321. ב-$W_N$ מוגדר בדף העזר כ-$e^{j2\\pi/N}$ וגרעין ה-DFT הוא $W_N^{-nk}$. בשאלה 3 לא מודפס טקסט פתיחה (ההגדרות כלולות בסעיפים)."
  },
  "questions": [
   {
    "number": 1,
-   "points": 25,
-   "topics": [
-    "t6",
-    "t7"
-   ],
-   "stem": "נתון אות בזמן בדיד $x[n]$ באורך $N$ ($n=0,1,\\ldots,N-1$), ו-$X^d[k]$ הוא ה-DFT בן $N$ הנקודות שלו; $X^f(\\theta)$ היא ה-DTFT של $x[n]$. מגדירים את $y[n]$, אות באורך $3N$, כריפוד באפסים של $x[n]$: $y[n]=x[n]$ עבור $0\\le n\\le N-1$ ו-$y[n]=0$ עבור $N\\le n\\le 3N-1$. $Y^d[k]$ הוא ה-DFT בן $3N$ הנקודות של $y[n]$. נסדר את התמרות ה-DFT בוקטורי עמודה: $\\underline X^d=\\left[X^d[0],\\ldots,X^d[N-1]\\right]^T\\in\\mathbb C^{N\\times1}$ ו-$\\underline Y^d=\\left[Y^d[0],\\ldots,Y^d[3N-1]\\right]^T\\in\\mathbb C^{3N\\times1}$.",
-   "figures": [],
-   "regions": [
-    {
-     "page": 101,
-     "view": [
-      858,
-      3903
-     ],
-     "box": [
-      40,
-      55,
-      800,
-      165
-     ]
-    }
-   ],
-   "subs": [
-    {
-     "label": "א",
-     "points": 8,
-     "text": "הראו ש-$Y^d[k]$ הוא דגימה של ה-DTFT $X^f(\\theta)$ של $x[n]$ בתדרים $\\theta=\\frac{2\\pi k}{3N}$, והסיקו מה הקשר בין $Y^d[k]$ ל-$X^d[k]$.",
-     "box": [
-      40,
-      165,
-      800,
-      705
-     ],
-     "lines": 1,
-     "review": "נוסח הסעיף שוחזר מפתרון הסטודנט (הוכחת $Y^d[k]=X^f(2\\pi k/3N)$ ומסקנה על $k=3l$); ייתכן שהשאלה המקורית מנוסחת אחרת.",
-     "solution": "**מוסכמות.** $W_N=e^{j2\\pi/N}$, כך ש-$X^d[k]=\\sum_{n=0}^{N-1}x[n]W_N^{-nk}=\\sum_{n=0}^{N-1}x[n]e^{-j2\\pi nk/N}$ (DFT סטנדרטי); $X^f(\\theta)=\\sum_n x[n]e^{-j\\theta n}$.\n\n**דגימת ה-DTFT.** מכיוון ש-$y[n]=0$ עבור $n\\ge N$:\n$$Y^d[k]=\\sum_{n=0}^{3N-1}y[n]e^{-j\\frac{2\\pi}{3N}nk}=\\sum_{n=0}^{N-1}x[n]e^{-j\\frac{2\\pi k}{3N}n}=X^f(\\theta)\\Big|_{\\theta=\\frac{2\\pi k}{3N}}$$\nכלומר ה-DFT של האות המרופד הוא דגימה של אותו DTFT, אך ברשת צפופה פי 3 (צעד $\\frac{2\\pi}{3N}$ במקום $\\frac{2\\pi}{N}$).\n\n**הקשר ל-$X^d$.** עבור $k=3l$, $l=0,\\ldots,N-1$, מתקבל $\\theta=\\frac{2\\pi\\cdot 3l}{3N}=\\frac{2\\pi l}{N}$, ולכן\n$$Y^d[3l]=X^f\\!\\left(\\tfrac{2\\pi l}{N}\\right)=X^d[l]\\qquad\\Longleftrightarrow\\qquad Y^d[k]=X^d\\!\\left[\\tfrac k3\\right]\\ \\ (3\\mid k).$$\n$2N$ הערכים האחרים של $Y^d$ ($k$ שאינו כפולה של 3) הם ערכי ביניים – אינטרפולציה בתדר בין הדגימות $X^d[l]$.\n\n**בדיקה.** $k=0$: $Y^d[0]=\\sum_n x[n]=X^d[0]$. סך האנרגיה: לפי פרסבל $\\frac1{3N}\\sum|Y^d|^2=\\sum|x|^2=\\frac1N\\sum|X^d|^2$, עקבי עם כך שהערכים הנוספים אינם אפס."
-    },
-    {
-     "label": "ב",
-     "points": 8,
-     "text": "בעזרת וקטורי העמודה $\\underline X^d,\\underline Y^d$ מצאו מטריצה $A\\in\\mathbb C^{3N\\times N}$ כך ש-$\\underline Y^d=A\\,\\underline X^d$ (בטאו אותה בעזרת מטריצות DFT ומטריצת ריפוד באפסים).",
-     "box": [
-      40,
-      705,
-      800,
-      1661
-     ],
-     "lines": 1,
-     "review": "נוסח הסעיף שוחזר מהפתרון (מטריצה $A=\\frac1NF_{3N}BF_N^H$); המילים המדויקות והדרישה 'בעזרת מטריצות DFT' הן הערכה.",
-     "solution": "**מוסכמות.** $[F_M]_{m,n}=e^{-j2\\pi mn/M}$ (מטריצת DFT בגודל $M\\times M$), ולכן $F_M^HF_M=M\\,I$ ו-$F_M^{-1}=\\frac1MF_M^H$.\n\n**שלבים.**\n1. מ-$\\underline X^d=F_N\\underline x$ מקבלים $\\underline x=\\frac1N F_N^H\\underline X^d$ (הכפלה ב-$\\frac1NF_N^H$ מחזירה לזמן).\n2. ריפוד באפסים הוא הכפלה במטריצה $B=\\begin{bmatrix}I_N\\\\0_N\\\\0_N\\end{bmatrix}\\in\\mathbb R^{3N\\times N}$: $\\underline y=B\\underline x$ (אותו וקטור, עם $2N$ אפסים בסוף).\n3. $\\underline Y^d=F_{3N}\\underline y$.\n\n**תשובה.**\n$$\\underline Y^d=\\underbrace{\\tfrac1N F_{3N}\\,B\\,F_N^H}_{A}\\ \\underline X^d,\\qquad A\\in\\mathbb C^{3N\\times N}.$$\n\n**בדיקה ממדים.** $(3N\\times3N)(3N\\times N)(N\\times N)\\to 3N\\times N$, וכפל ב-$\\underline X^d\\in\\mathbb C^{N\\times1}$ נותן $3N\\times1$ כנדרש."
-    },
-    {
-     "label": "ג",
-     "points": 9,
-     "text": "רשמו את $A$ באופן מפורט יותר ובטאו ופשטו את האיבר הכללי $[A]_{p,q}$ שלה. הסבירו כיצד תופעת הריפוד באפסים באה לידי ביטוי במטריצה.",
-     "box": [
-      40,
-      1661,
-      800,
-      3660
-     ],
-     "lines": 1,
-     "review": "נוסח הסעיף שוחזר מהפתרון ומהערת הבודק ('הפגנת הבנה כיצד תופעת הריפוד באפסים באה לידי ביטוי'); ייתכן שהבקשה להסבר אינה חלק מהנוסח המקורי.",
-     "solution": "**כתיבה מפורטת.** $BF_N^H=\\begin{bmatrix}F_N^H\\\\0\\\\0\\end{bmatrix}$, ולכן $A=\\frac1NF_{3N}\\begin{bmatrix}F_N^H\\\\0\\\\0\\end{bmatrix}$: כפל ב-$F_{3N}$ משתמש רק ב-$N$ העמודות הראשונות שלה (העמודות המתאימות ל-$2N$ האפסים \"נמחקות\" בכפל באפסים).\n\n**האיבר הכללי** ($p=0,\\ldots,3N-1$ שורה, $q=0,\\ldots,N-1$ עמודה): $[F_{3N}]_{p,m}=e^{-j2\\pi pm/3N}$ ו-$[F_N^H]_{m,q}=e^{+j2\\pi mq/N}$ ולכן\n$$[A]_{p,q}=\\frac1N\\sum_{m=0}^{N-1}e^{-j\\frac{2\\pi pm}{3N}}e^{j\\frac{2\\pi mq}{N}}=\\frac1N\\sum_{m=0}^{N-1}e^{j\\theta m},\\qquad \\theta=\\frac{2\\pi}{3N}(3q-p).$$\n\n**סכום גאומטרי.** עבור $\\theta\\ne0$ (כאן $|3q-p|<3N$, ולכן $\\theta=0$ רק כש-$p=3q$):\n$$[A]_{p,q}=\\frac1N\\cdot\\frac{1-e^{jN\\theta}}{1-e^{j\\theta}}=\\frac1N\\,e^{j\\theta\\frac{N-1}{2}}\\,\\frac{\\sin(N\\theta/2)}{\\sin(\\theta/2)},\\qquad \\frac{N\\theta}{2}=\\frac{\\pi(3q-p)}{3},$$\nו-$[A]_{3q,q}=1$. הביטוי $\\frac{\\sin(N\\theta/2)}{\\sin(\\theta/2)}$ הוא גרעין דיריכלה $D_N(\\theta)$, והגורם $e^{j\\theta(N-1)/2}$ הוא פאזה לינארית (הסדרה מתחילה ב-$n=0$ ולא סימטרית סביב 0).\n\n**משמעות – ריפוד באפסים.**\n- שורות $p=3l$: $3q-p=3(q-l)$, ולכן $\\sin(N\\theta/2)=\\sin(\\pi(q-l))=0$ בעוד המכנה $\\sin\\frac{\\pi(q-l)}{N}\\ne0$ עבור $q\\ne l$. לכן $[A]_{3l,q}=\\delta[q-l]$, כלומר $Y^d[3l]=X^d[l]$ – הדגימות המקוריות נשמרות בדיוק (תואם סעיף א').\n- שורות $p\\not\\equiv0\\pmod 3$: $Y^d[p]=\\sum_q[A]_{p,q}X^d[q]$ הוא צירוף של **כל** דגימות $X^d$ עם משקלי דיריכלה – אינטרפולציה בתדר. כלומר ריפוד באפסים בזמן אינו מוסיף מידע, אלא מדגם את אותו DTFT ביתר צפיפות.\n\n*הערה: בפתרון הסרוק שבקובץ התקבלה הפאזה $e^{-j\\theta(N-1)/2}$ ללא הגורם $\\frac1N$; נראה שבהצבה $W_{3N}$ נשמט סימן, ושהגורם $\\frac1N$ נבלע בסימון $D_N$. בדיקה: $p=3q$ נותן $\\theta=0$ והערך 1 רק עם הגורם $\\frac1N$.*"
-    }
-   ]
-  },
-  {
-   "number": 2,
    "points": 30,
+   "stem": "נתון אות $x(t)$ צר-סרט המקיים $X^F(\\omega)=0 \\;\\; \\forall\\, |\\omega|>\\omega_m$ ונתון מרווח דגימה $T_s>0$. האות נדגם ע\"י רכבת הלמים $p_{T_s}(t)=\\sum_{n=-\\infty}^{\\infty}\\delta(t-nT_s)$ ומתקבל $x_p(t)=x(t)\\cdot p_{T_s}(t)$. בנוסף נתון $y(t)=x\\left(t-\\frac{T_s}{4}\\right)$ שנדגם אף הוא ומתקבל $y_p(t)=y(t)\\cdot p_{T_s}(t)$.",
+   "figures": [
+    "איור 1: מבנה המערכת הכוללת. הכניסה $x(t)$ מתפצלת לשני ענפים. בענף העליון: כפל ב-$p_{T_s}(t)$ שנותן $x_p(t)$ ואחריו בלוק Delay. בענף התחתון: בלוק Delay שנותן $y(t)$ ואחריו כפל ב-$p_{T_s}(t)$ שנותן $y_p(t)$. פלט הענף העליון נכנס בסימן + והתחתון בסימן - לסוכם שמוציא $z(t)$."
+   ],
    "topics": [
     "t2",
-    "t4",
     "t3"
    ],
-   "stem": "נתון אות רציף $x(t)$ בעל התמרת פורייה $X^F(\\omega)$ המתאפסת עבור $|\\omega|>\\omega_m$. נסמן $p_{T_s}(t)=\\sum_{n=-\\infty}^{\\infty}\\delta(t-nT_s)$ (רכבת הלמים), $\\omega_s=\\frac{2\\pi}{T_s}$, ו-$x_p(t)=x(t)\\,p_{T_s}(t)$. בנוסף נתון $y(t)=x\\!\\left(t-\\frac{T_s}{4}\\right)$ ו-$y_p(t)=y(t)\\,p_{T_s}(t)$.",
-   "figures": [],
    "regions": [
     {
-     "page": 102,
+     "page": 2,
      "view": [
-      858,
-      6505
+      910,
+      1287
      ],
      "box": [
-      380,
-      50,
-      820,
-      115
+      200,
+      100,
+      780,
+      530
      ]
     }
    ],
@@ -107,69 +41,133 @@
     {
      "label": "א",
      "points": 6,
-     "text": "בטאו את $X_p^F(\\omega)$ ואת $Y_p^F(\\omega)$ באמצעות $X^F(\\omega)$.",
+     "text": "כתבו ביטוי מפורש ל-$X_p^F(\\omega)$ ו-$Y_p^F(\\omega)$ כתלות ב-$X^F(\\omega)$.",
      "box": [
-      40,
-      115,
-      820,
-      1330
+      200,
+      550,
+      780,
+      582
      ],
      "lines": 1,
-     "review": "הנוסח שוחזר מפתרון הסטודנט; לא ברור אם השאלה ביקשה את שתי ההתמרות או רק רמזה עליהן.",
-     "solution": "**מוסכמות.** $X^F(\\omega)=\\int x(t)e^{-j\\omega t}dt$; $P^F(\\omega)=\\omega_s\\sum_k\\delta(\\omega-k\\omega_s)$ היא התמרת רכבת ההלמים.\n\n**$x_p$.** הכפלה בזמן היא קונבולוציה בתדר: $X_p^F=\\frac1{2\\pi}X^F*P^F$, ולכן\n$$X_p^F(\\omega)=\\frac1{T_s}\\sum_{k=-\\infty}^{\\infty}X^F(\\omega-k\\omega_s)\\qquad(\\text{שכפולים סביב כפולות של }\\omega_s).$$\n\n**$y_p$.** $Y^F(\\omega)=e^{-j\\omega T_s/4}X^F(\\omega)$, ולפי אותה נוסחה (על $y$ במקום $x$):\n$$Y_p^F(\\omega)=\\frac1{T_s}\\sum_kY^F(\\omega-k\\omega_s)=\\frac1{T_s}\\sum_ke^{-j(\\omega-k\\omega_s)\\frac{T_s}{4}}X^F(\\omega-k\\omega_s).$$\nמכיוון ש-$e^{jk\\omega_s T_s/4}=e^{jk\\pi/2}=j^k$:\n$$\\boxed{Y_p^F(\\omega)=\\frac1{T_s}e^{-j\\omega T_s/4}\\sum_{k=-\\infty}^{\\infty}j^{\\,k}\\,X^F(\\omega-k\\omega_s)}$$\n\n**הערה.** $y_p$ אינו $x_p$ מוזז: $y_p$ דוגם את האות המוזז בזמנים $nT_s$, ולכן ההשהיה נכנסת לשכפול ה-$k$ בפאזה $j^k$ (ו\"מוסיפה\" מידע שונה על כל שכפול).\n\n**בדיקה.** $k=0$: שני הביטויים מזדהים עד כדי הגורם $e^{-j\\omega T_s/4}$ (הזזה של $T_s/4$ של התחום הבסיסי), כצפוי."
+     "solution": "**מוסכמות:** $\\omega_s=2\\pi/T_s$, התמרת פורייה $X^F(\\omega)=\\int x(t)e^{-j\\omega t}dt$.\n\n**דגימה אידיאלית.** $p_{T_s}(t)$ מחזורית ולכן $P^F(\\omega)=\\omega_s\\sum_k\\delta(\\omega-k\\omega_s)$. כפל בזמן הוא קונבולוציה בתדר חלקי $2\\pi$:\n\n$$X_p^F(\\omega)=\\frac{1}{2\\pi}X^F(\\omega)*P^F(\\omega)=\\frac{1}{T_s}\\sum_{n=-\\infty}^{\\infty}X^F(\\omega-n\\omega_s)$$\n\n**האות המוסט.** $y(t)=x(t-T_s/4)$ ולכן $Y^F(\\omega)=e^{-j\\omega T_s/4}X^F(\\omega)$. אחרי הדגימה (אותה נוסחה, עם $Y^F$ במקום $X^F$):\n\n$$Y_p^F(\\omega)=\\frac{1}{T_s}\\sum_{n=-\\infty}^{\\infty}Y^F(\\omega-n\\omega_s)=\\frac{1}{T_s}\\sum_{n=-\\infty}^{\\infty}X^F(\\omega-n\\omega_s)\\,e^{-j(\\omega-n\\omega_s)T_s/4}$$\n\n**בדיקה:** עבור $T_s\\to$ כללי ו-$n=0$ מתקבל $e^{-j\\omega T_s/4}X^F(\\omega)/T_s$, כצפוי מהיסט של $T_s/4$."
     },
     {
      "label": "ב",
      "points": 12,
-     "text": "נתון כעת ש-$\\omega_s=\\omega_m$ ו-$X^F(\\omega)$ הוא משולש סימטרי בעל תמיכה $|\\omega|<\\omega_m$. נגדיר $z(t)=x_p\\!\\left(t-\\frac{T_s}{4}\\right)-y_p(t)$. מצאו את $Z^F(\\omega)$ ושרטטו את $|Z^F(\\omega)|$.",
+     "text": "מסעיף זה ואילך נתון $\\omega_s\\triangleq\\frac{2\\pi}{T_s}=\\omega_m$. נתון האות $z(t)=x_p\\left(t-\\frac{T_s}{4}\\right)-y_p(t)$\n- כתבו ביטוי **פשוט ככל הניתן** ל-$Z^F(\\omega)$ כתלות ב-$X^F(\\omega)$.\n- עבור אות כניסה לדוגמה (רק בסעיף זה) $X^F(\\omega)=\\Lambda\\left(\\frac{\\omega}{\\omega_m}\\right)=\\begin{cases}1-|\\omega/\\omega_m|,&|\\omega|<\\omega_m\\\\0,&\\text{otherwise}\\end{cases}$\nשרטטו את $|Z^F(\\omega)|$ במרחב התדר.",
      "box": [
-      40,
-      1330,
-      820,
-      3292
+      200,
+      585,
+      780,
+      805
      ],
-     "lines": 1,
-     "review": "נוסח שוחזר מהפתרון; צורת $X^F$ (משולש), גובהו 1 במרכז ותמיכתו $\\omega_m$ הם הנחה על סמך השרטוט של הסטודנט, ויש לאמת מול המקור.",
-     "solution": "**מוסכמות.** נניח ש-$X^F(\\omega)=\\Lambda(\\omega/\\omega_m)=\\max(0,1-|\\omega|/\\omega_m)$ (משולש סימטרי, גובה 1 ב-$\\omega=0$) ו-$\\omega_s=\\omega_m$. כל שכפול $k$ הוא משולש שמרכזו ב-$k\\omega_s$ ותמיכתו $\\big((k-1)\\omega_s,(k+1)\\omega_s\\big)$, כלומר שכפולים סמוכים חופפים (תת-דגימה, aliasing).\n\n**חישוב $Z^F$.** $x_p(t-T_s/4)\\leftrightarrow e^{-j\\omega T_s/4}X_p^F$, ולכן לפי סעיף א':\n$$Z^F(\\omega)=\\frac1{T_s}e^{-j\\omega T_s/4}\\sum_k\\big(1-j^k\\big)X^F(\\omega-k\\omega_s).$$\n$$1-j^k=1-e^{j\\pi k/2}=e^{j\\pi k/4}\\big(e^{-j\\pi k/4}-e^{j\\pi k/4}\\big)=-2j\\,e^{j\\pi k/4}\\sin\\!\\Big(\\frac{2\\pi k}{8}\\Big)$$\n$$\\boxed{Z^F(\\omega)=\\frac{-2j}{T_s}e^{-j\\omega T_s/4}\\sum_{k=-\\infty}^{\\infty}e^{j\\pi k/4}\\sin\\!\\Big(\\frac{2\\pi k}{8}\\Big)X^F(\\omega-k\\omega_s)}$$\nהמקדמים $c_k=1-j^k$ מחזוריים עם מחזור 4: $c_0=0,\\ c_1=1-j,\\ c_2=2,\\ c_3=1+j$ (ואז חוזר), עם גדלים $|c_k|=0,\\sqrt2,2,\\sqrt2$.\n\n**גודל.** בחלקי החפיפה יש לחבר מרוכבים (הפאזות $e^{j\\pi k/4}$ שונות). עבור $\\omega\\ge0$ נכתוב $\\omega=(m+u)\\omega_s$, $0\\le u\\le1$; אז רק השכפולים $m,m+1$ תורמים, עם משקלים $1-u$ ו-$u$:\n$$|Z^F|=\\frac1{T_s}\\big|c_m(1-u)+c_{m+1}u\\big|.$$\n- $0\\le\\omega\\le\\omega_s$: $\\frac{\\sqrt2}{T_s}u$\n- $\\omega_s\\le\\omega\\le2\\omega_s$: $\\frac1{T_s}\\big|(1-j)(1-u)+2u\\big|=\\frac1{T_s}\\sqrt{2+2u^2}$\n- $2\\omega_s\\le\\omega\\le3\\omega_s$: $\\frac1{T_s}\\big|2(1-u)+(1+j)u\\big|=\\frac1{T_s}\\sqrt{4-4u+2u^2}$\n- $3\\omega_s\\le\\omega\\le4\\omega_s$: $\\frac{\\sqrt2}{T_s}(1-u)$\n\nואז הכל חוזר במחזור $4\\omega_s$, ו-$|Z^F|$ זוגי ($X^F$ ממשי וזוגי).\n\n**שרטוט.** $|Z^F|$ הוא רצף של \"גבעות\" רחבות: אפס ב-$\\omega=0,\\pm4\\omega_s,\\ldots$; עולה ל-$\\frac{\\sqrt2}{T_s}\\approx\\frac{1.41}{T_s}$ ב-$\\pm\\omega_s$ (בתחילה בשיפוע ישר), ממשיך ל-**שיא $\\frac2{T_s}$ ב-$\\pm2\\omega_s$**, יורד ל-$\\frac{\\sqrt2}{T_s}$ ב-$\\pm3\\omega_s$ ושוב ל-0 ב-$\\pm4\\omega_s$; הגבעה סימטרית סביב $2\\omega_s$. בין הנקודות העקום מעט קעור (למשל $u=\\frac12$ ב-$[\\omega_s,2\\omega_s]$: $\\frac{1.58}{T_s}$ ולא $\\frac{1.71}{T_s}$ כסכום הגדלים).\n\n**בדיקה.** ב-$\\omega=2\\omega_s$ רק $k=2$ תורם ($X^F(\\pm\\omega_s)=0$): $|Z^F|=\\frac{|c_2|}{T_s}=\\frac2{T_s}$ ✓. ההפרש $x_p(t-T_s/4)-y_p$ מבטל את $k=0,4,\\ldots$ (מקדם 0), ולכן אין \"תוכן\" ב-$\\omega=0$.\n\n*הערה: בפתרון הסרוק נשמט הגורם $e^{j\\pi k/4}$ ושורטטה מעטפת של סכום גדלים (גבעה כמעט ישרה-חלקים, אותו שיא $\\frac2{T_s}$ ואותם ערכים ב-$\\omega_s,2\\omega_s$); ההבדל מופיע רק באזורי החפיפה.*"
+     "lines": 8,
+     "solution": "**מוסכמות:** $\\omega_s=\\omega_m$, כלומר $T_s=2\\pi/\\omega_m$ ו-$\\omega_m T_s/4=\\pi/2$. שימו לב: זו דגימה בחצי מקצב נייקוויסט ($\\omega_s<2\\omega_m$) ולכן יש חפיפה (aliasing) בין העתקי הספקטרום.\n\n**ביטוי ל-$Z^F$.** השהיה של $T_s/4$ מכפילה בתדר ב-$e^{-j\\omega T_s/4}$:\n\n$$Z^F(\\omega)=e^{-j\\omega T_s/4}X_p^F(\\omega)-Y_p^F(\\omega)=\\frac{1}{T_s}\\sum_n X^F(\\omega-n\\omega_s)\\left[e^{-j\\omega T_s/4}-e^{-j(\\omega-n\\omega_s)T_s/4}\\right]$$\n\nמוציאים גורם משותף $e^{-j\\omega T_s/4}$ ומשתמשים ב-$\\omega_sT_s/4=\\pi/2$:\n\n$$Z^F(\\omega)=\\frac{e^{-j\\omega T_s/4}}{T_s}\\sum_{n=-\\infty}^{\\infty}\\left(1-e^{jn\\pi/2}\\right)X^F(\\omega-n\\omega_m)=\\frac{e^{-j\\omega T_s/4}}{T_s}\\sum_{n}\\left(1-j^{\\,n}\\right)X^F(\\omega-n\\omega_m)$$\n\nבצורה שקולה: $1-e^{jn\\pi/2}=-2j\\,e^{jn\\pi/4}\\sin\\!\\left(\\tfrac{\\pi n}{4}\\right)$. המקדם $c_n=1-j^n$ מחזורי ב-$n$ עם מחזור 4:\n\n$$c_0=0,\\quad c_1=1-j,\\quad c_2=2,\\quad c_3=1+j,\\quad c_4=0,\\ \\dots$$\n\nלכן העתקים עם $n=4k$ נעלמים (מתבטלים בין שני הענפים), וכל השאר נשארים, כל אחד במשקל אחר.\n\n**שרטוט עבור $X^F=\\Lambda(\\omega/\\omega_m)$.** משולש שבסיסו $[-\\omega_m,\\omega_m]$ וגובהו 1. ההעתק ה-$n$ הוא משולש ממורכז ב-$n\\omega_m$ שחופף למשולשים שכנים. נסמן $u=\\omega/\\omega_m$. ב-$u\\in[n,n+1]$ פועלים רק ההעתקים $n$ ו-$n+1$, והגורם $e^{-j\\omega T_s/4}$ הוא בעל גודל 1, לכן:\n\n$$|Z^F|=\\frac{1}{T_s}\\Big|c_n\\,(n+1-u)+c_{n+1}\\,(u-n)\\Big|$$\n\nהתוצאה ($|Z^F|$ זוגי, ומחזורי עם מחזור $4\\omega_m$, כי $z(t)$ ממשי ו-$c_n$ מחזורי):\n\n| תחום $u$ | $T_s\\,\\lvert Z^F\\rvert$ |\n|---|---|\n| $[0,1]$ | $\\sqrt2\\,u$ (ישר, מ-0 ל-$\\sqrt2$) |\n| $[1,2]$ | $\\sqrt{2+2(u-1)^2}$ (מ-$\\sqrt2$ ל-2) |\n| $[2,3]$ | $\\sqrt{2+2(u-3)^2}$ (מ-2 ל-$\\sqrt2$) |\n| $[3,4]$ | $\\sqrt2\\,(4-u)$ (ישר, מ-$\\sqrt2$ ל-0) |\n\nהערכים בנקודות הקריטיות: $|Z^F|=0$ ב-$\\omega=0,\\pm4\\omega_m,\\pm8\\omega_m,\\dots$; $\\sqrt2/T_s$ ב-$\\pm\\omega_m,\\pm3\\omega_m$; $2/T_s$ ב-$\\pm2\\omega_m$. כלומר ה\"גבעות\" נוצרות סביב $\\pm\\omega_m,\\pm2\\omega_m,\\pm3\\omega_m$ וכן הלאה, ובראשית ובכפולות של $4\\omega_m$ יש אפסים. שימו לב שבין העתקים שכנים ההפרש בפאזה גורם לשקע קל לעומת אינטרפולציה לינארית של הגדלים (למשל ב-$u=1.5$: $\\sqrt{2.5}\\cdot\\sqrt2/\\,T_s\\approx1.58/T_s$ ולא $1.71/T_s$).\n\n**בדיקה:** ב-$\\omega=0$ רק $n=0$ ו-$n=\\pm1$ יכולים לתרום, ו-$X^F(\\mp\\omega_m)=0$ ו-$c_0=0$, ולכן $Z^F(0)=0$."
     },
     {
      "label": "ג",
      "points": 12,
-     "text": "נגדיר $v(t)=z(t)*\\mathrm{sinc}\\!\\left(\\frac{t}{T_s/2}\\right)$. חשבו ושרטטו את $V^F(\\omega)$. הציעו מערכת שמשחזרת את $x(t)$ מתוך $v(t)$ וקבעו אם היא LTI.",
+     "text": "נתון האות $v(t)=\\int_{-\\infty}^{\\infty}z(\\tau)\\,\\mathrm{sinc}\\left(\\frac{t-\\tau}{T_s/2}\\right)d\\tau$.\n- מצאו קשר בתדר בין $V^F(\\omega)$ לבין $Z^F(\\omega)$.\n- מצאו ביטוי ל-$V^F(\\omega)$ כתלות ב-$X^F(\\omega)$ ושרטטו אותו במרחב התדר.\n- הציעו מערכת לשחזור **מדויק** של $x(t)$ מתוך $v(t)$. האם זו מערכת LTI?\n- שרטטו דיאגרמה המתארת את מערכת השחזור שבניתם.",
      "box": [
-      40,
-      3292,
-      820,
-      5640
+      200,
+      806,
+      780,
+      982
      ],
-     "lines": 1,
-     "review": "נוסח שוחזר מהפתרון (כולל המילים 'שרטטו', 'הציעו מערכת' ו'האם LTI'); הגדרת ה-sinc (מנורמל) הנחה.",
-     "solution": "**מסנן.** עם $\\mathrm{sinc}(u)=\\frac{\\sin\\pi u}{\\pi u}$: $\\mathrm{sinc}\\!\\left(\\frac{t}{T}\\right)\\leftrightarrow T\\,\\Pi\\!\\left(\\frac{\\omega T}{2\\pi}\\right)$, כלומר עבור $T=\\frac{T_s}2$ מתקבל מסנן מעביר-נמוכים אידיאלי\n$$H(\\omega)=\\frac{T_s}2\\,\\Pi\\!\\left(\\frac{\\omega}{2\\omega_s}\\right)\\quad(\\text{עובר }|\\omega|<\\omega_s,\\ \\text{הגבר }\\tfrac{T_s}{2}).$$\nלכן $V^F(\\omega)=H(\\omega)Z^F(\\omega)$.\n\n**אילו שכפולים נשארים.** בתחום $|\\omega|<\\omega_s$: $k=0$ מקדמו 0; $k=\\pm2$ מתחילים רק ב-$|\\omega|=\\omega_s$; נשארים $k=\\pm1$. עבור $0<\\omega<\\omega_s$ רק $k=1$ תורם, ו-$X^F(\\omega-\\omega_s)=\\frac{\\omega}{\\omega_s}$; עבור $-\\omega_s<\\omega<0$ רק $k=-1$ (עם $c_{-1}=1-j^{-1}=1+j$) ו-$X^F(\\omega+\\omega_s)=\\frac{|\\omega|}{\\omega_s}$. לכן\n$$V^F(\\omega)=\\frac12e^{-j\\omega T_s/4}\\,\\frac{|\\omega|}{\\omega_s}\\cdot\\begin{cases}1-j&\\omega>0\\\\1+j&\\omega<0\\end{cases}\\ =\\ \\boxed{\\frac1{\\sqrt2}\\,e^{-j\\omega T_s/4}\\,e^{-j\\frac\\pi4\\mathrm{sgn}(\\omega)}\\,\\frac{|\\omega|}{\\omega_s}\\,\\Pi\\!\\left(\\frac{\\omega}{2\\omega_s}\\right)}$$\nשרטוט: $|V^F|=\\frac1{\\sqrt2}\\frac{|\\omega|}{\\omega_s}$ בתחום $|\\omega|<\\omega_s$ – צורת \"V\" (אפס ב-0, עולה ליניארית עד $\\frac1{\\sqrt2}$ ב-$\\pm\\omega_s$), ואפס מחוץ לתחום. הפאזה: $-\\frac{\\omega T_s}4\\mp\\frac\\pi4$.\n\n**שחזור $x(t)$ מתוך $v(t)$.** הרעיון: ה\"V\" הוא החצי העולה של המשולש $X^F$ בהזזה של $\\pm\\omega_s$ – מזיזים בחזרה ומחברים.\n1. **תיקון השהיה** (LTI): הכפלה ב-$e^{+j\\omega T_s/4}$ בתדר, כלומר $v_1(t)=v(t+T_s/4)$.\n2. **תיקון פאזה** (LTI): מסנן $G(\\omega)=\\sqrt2\\,e^{j\\frac\\pi4\\mathrm{sgn}(\\omega)}=1+j\\,\\mathrm{sgn}(\\omega)$ (שווה $\\delta-\\mathcal H$ כאשר $\\mathcal H$ הוא התמרת הילברט, $-j\\,\\mathrm{sgn}\\,\\omega$). התוצאה: $U(\\omega)=\\frac{|\\omega|}{\\omega_s}\\Pi\\!\\left(\\frac{\\omega}{2\\omega_s}\\right)$, ממשי וזוגי.\n3. **הכפלה ב-$2\\cos(\\omega_s t)$:** בתדר $W(\\omega)=U(\\omega-\\omega_s)+U(\\omega+\\omega_s)$. עבור $0<\\omega<\\omega_s$: $U(\\omega-\\omega_s)=1-\\frac\\omega{\\omega_s}$ ו-$U(\\omega+\\omega_s)=0$, ובאופן סימטרי עבור $\\omega<0$, ולכן $W(\\omega)=1-\\frac{|\\omega|}{\\omega_s}=X^F(\\omega)$ בתחום $|\\omega|<\\omega_s$. בשאר התחום ($\\omega_s<|\\omega|<2\\omega_s$) נשארים עותקים לא רצויים.\n4. **מסנן מעביר-נמוכים** $\\Pi\\!\\left(\\frac{\\omega}{2\\omega_s}\\right)$ (הגבר 1) מסיר את העותקים ומשאיר $X^F(\\omega)$, כלומר מתקבל $x(t)$ בדיוק – למרות ש-$\\omega_s=\\omega_m$ מתחת לקצב נייקוויסט; המידע החסר נלקח מהדגימה המוזזת $y_p$.\n\nתרשים בלוקים: $v(t)\\to[e^{j\\omega T_s/4}]\\to[1+j\\,\\mathrm{sgn}\\,\\omega]\\to(\\times\\,2\\cos\\omega_st)\\to[\\mathrm{LPF}:\\Pi(\\omega/2\\omega_s)]\\to x(t)$.\n\n**האם המערכת LTI?** לא. שלבים 1, 2 ו-4 הם LTI, אבל הכפלה ב-$2\\cos(\\omega_s t)$ משתנה בזמן: השהיית הכניסה ב-$\\tau$ אינה משהה את היציאה ב-$\\tau$ (נושא המוסך משנה את הפאזה), ובתדר היא יוצרת רכיבים בתדרים שלא היו בכניסה (הזזות $\\pm\\omega_s$) – תכונה האסורה במערכת LTI.\n\n*הערה: בפתרון הסרוק נכתב בלוק הכפלה בקבוע-פאזה $\\sqrt2\\,j\\,e^{j\\omega T_s/4}$ (בלי התלות ב-$\\mathrm{sgn}\\,\\omega$); נראה ששם הוזנח הגורם $e^{j\\pi k/4}$ מסעיף ב', ובמסגרת זו הפאזה בין $\\omega>0$ ל-$\\omega<0$ זהה. בפתרון שלמעלה הפאזה נשמרה במלואה.*"
+     "lines": 5,
+     "solution": "**מוסכמות:** $\\mathrm{sinc}(x)=\\frac{\\sin\\pi x}{\\pi x}$ (כמו בדף הנוסחאות), כך ש-$\\mathrm{sinc}(t/T')\\leftrightarrow T'\\,\\Pi\\!\\left(\\frac{\\omega T'}{2\\pi}\\right)$, כלומר מלבן ברוחב $2\\pi/T'$.\n\n**הקשר בין $V^F$ ל-$Z^F$.** $v(t)=\\int z(\\tau)\\,\\mathrm{sinc}\\!\\left(\\frac{t-\\tau}{T_s/2}\\right)d\\tau=\\left(z*\\mathrm{sinc}\\tfrac{t}{T_s/2}\\right)(t)$ – קונבולוציה, כלומר סינון. עבור $T'=T_s/2$ המלבן הוא $|\\omega|<\\pi/T'=2\\pi/T_s=\\omega_s=\\omega_m$, ולכן:\n\n$$V^F(\\omega)=\\frac{T_s}{2}\\,Z^F(\\omega)\\,\\Pi\\!\\left(\\frac{\\omega}{2\\omega_m}\\right)=\\begin{cases}\\frac{T_s}{2}Z^F(\\omega)&|\\omega|<\\omega_m\\\\0&\\text{else}\\end{cases}$$\n\n**ביטוי ב-$X^F$.** מתחום $|\\omega|<\\omega_m$ רק $n=\\pm1$ תורמים ($c_0=0$, וההעתקים $|n|\\ge2$ מתחילים ב-$|\\omega|\\ge\\omega_m$), כאשר $c_1=1-j$ ו-$c_{-1}=1+j$:\n\n$$V^F(\\omega)=\\frac12e^{-j\\omega T_s/4}\\Big[(1-j)X^F(\\omega-\\omega_m)+(1+j)X^F(\\omega+\\omega_m)\\Big],\\quad|\\omega|<\\omega_m$$\n\nבתחום הזה, עבור $\\omega>0$ האיבר $X^F(\\omega+\\omega_m)$ מתאפס (הארגומנט מחוץ לתמיכה) ועבור $\\omega<0$ מתאפס $X^F(\\omega-\\omega_m)$. לכן:\n\n$$V^F(\\omega)=\\begin{cases}\\frac{1-j}{2}e^{-j\\omega T_s/4}X^F(\\omega-\\omega_m)&0<\\omega<\\omega_m\\\\[2pt]\\frac{1+j}{2}e^{-j\\omega T_s/4}X^F(\\omega+\\omega_m)&-\\omega_m<\\omega<0\\end{cases}$$\n\nכלומר $V^F$ מכיל, במעבר $[-\\omega_m,\\omega_m]$, את החצי השלילי של $X^F$ מוזז ימינה ב-$\\omega_m$ ואת החצי החיובי מוזז שמאלה ב-$\\omega_m$, בלי חפיפה ביניהם.\n\n**שרטוט עבור המשולש.** $X^F(\\omega-\\omega_m)=u$ ב-$u\\in[0,1]$, ולכן $|V^F|=\\frac{|1\\mp j|}{2}|u|=\\frac{\\sqrt2}{2}\\,|\\omega/\\omega_m|$: צורת V – ישר עולה מ-0 בראשית עד $\\frac{\\sqrt2}{2}$ ב-$\\pm\\omega_m$, ואפס מחוץ ל-$[-\\omega_m,\\omega_m]$.\n\n**שחזור מדויק.** מהביטוי למעלה אפשר לשחזר כל חצי של $X^F$ (הפאזה והגודל ידועים). כאשר $\\omega_m T_s/4=\\pi/2$:\n\n- $-\\omega_m<\\omega<0$: $X^F(\\omega)=(-1+j)\\,e^{j\\omega T_s/4}\\,V^F(\\omega+\\omega_m)$\n- $0<\\omega<\\omega_m$: $X^F(\\omega)=(-1-j)\\,e^{j\\omega T_s/4}\\,V^F(\\omega-\\omega_m)$\n\n(בדיקה: $V^F(\\omega+\\omega_m)=\\frac{1+j}{2}e^{-j(\\omega+\\omega_m)T_s/4}X^F(\\omega)=\\frac{1+j}{2}(-j)e^{-j\\omega T_s/4}X^F=-\\frac{1+j}{2}\\ldots$, והיפוך נותן $\\frac{-2}{1+j}=-(1-j)=-1+j$, כנדרש.)\n\nמערכת השחזור, בשני ענפים מקבילים שמוצאם מחוברים:\n\n$$\\hat x(t)=e^{-j\\omega_mt}\\,(g_1*v)(t)+e^{j\\omega_mt}\\,(g_2*v)(t)$$\n\nעם המסננים\n\n$$G_1(\\omega)=(1+j)\\,e^{j\\omega T_s/4}\\,\\mathbb 1_{\\{0<\\omega<\\omega_m\\}},\\qquad G_2(\\omega)=(1-j)\\,e^{j\\omega T_s/4}\\,\\mathbb 1_{\\{-\\omega_m<\\omega<0\\}}$$\n\n(ב-$G_1$ ו-$G_2$ כבר הוכנס גורם ההשהיה $e^{\\pm j\\omega_mT_s/4}=\\mp j$ הנובע מכך שההזזה בתדר מתבצעת אחרי הסינון.) בדיקה: ענף 1 נותן ב-$-\\omega_m<\\omega<0$ את $V^F(\\omega+\\omega_m)(1+j)e^{j(\\omega+\\omega_m)T_s/4}=(j-1)e^{j\\omega T_s/4}V^F(\\omega+\\omega_m)$ ✓; ענף 2 נותן ב-$0<\\omega<\\omega_m$ את $(-j)(1-j)e^{j\\omega T_s/4}V^F(\\omega-\\omega_m)=(-1-j)e^{j\\omega T_s/4}V^F(\\omega-\\omega_m)$ ✓.\n\nהסינון $e^{j\\omega T_s/4}$ הוא הקדמה בזמן של $T_s/4$ (לא סיבתי); בפועל מוסיפים השהיה כוללת קבועה.\n\n**דיאגרמה:**\n\n```\n            +--> [ G1: מסנן על (0,ωm), (1+j)e^{jωTs/4} ] --> (x) e^{-jωm t} --+\nv(t) ------>|                                                                   (+) --> x^(t)\n            +--> [ G2: מסנן על (-ωm,0), (1-j)e^{jωTs/4} ] --> (x) e^{+jωm t} -+\n```\n\n**האם LTI?** לא. המסננים $G_1,G_2$ הם LTI, אבל הכפל באקספוננטים המרוכבים $e^{\\pm j\\omega_mt}$ הוא פעולה תלוית זמן (הזזה בתדר אינה אינווריאנטית להזזה בזמן: הזזת הכניסה ב-$t_0$ גורמת לפאזה $e^{\\pm j\\omega_mt_0}$ נוספת, שונה בשני הענפים). לכן המערכת כולה אינה LTI.\n\n*הערה: בפתרון הסרוק שבקובץ המסננים $G_1,G_2$ זהים לאלה, אך הזזת הספקטרום מסומנת $W_1(\\omega-\\omega_m)+W_2(\\omega+\\omega_m)$. מהביטוי ל-$V^F$ למעלה (החצי החיובי של $V^F$ מכיל את החצי השלילי של $X^F$) נראה שההזזה הנכונה היא בכיוון ההפוך, $W_1(\\omega+\\omega_m)+W_2(\\omega-\\omega_m)$, כפי שכתבנו.*"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "points": 25,
+   "stem": "נתונה סדרה $\\{x[n]\\}_{n=0}^{N-1}$ באורך $N$. נסמן ב-$\\{X^d[k]\\}_{k=0}^{N-1}$ את התמרת ה-DFT שלה וב-$X^f(\\theta)$ את התמרת ה-DTFT. מגדירים סדרה חדשה $\\{y[n]\\}_{n=0}^{3N-1}$ באורך $3N$ להיות: $\\{y[n]\\}_{n=0}^{3N-1}=\\{x[0],\\dots,x[N-1],0,\\dots,0\\}$. נסמן ב-$\\{Y^d[k]\\}_{k=0}^{3N-1}$ את התמרת ה-DFT של $\\{y[n]\\}_{n=0}^{3N-1}$.",
+   "figures": [],
+   "topics": [
+    "t7",
+    "t6",
+    "t5"
+   ],
+   "regions": [
+    {
+     "page": 3,
+     "view": [
+      910,
+      1287
+     ],
+     "box": [
+      130,
+      100,
+      780,
+      340
+     ]
+    }
+   ],
+   "subs": [
+    {
+     "label": "א",
+     "points": 8,
+     "text": "בטאו את $\\{Y^d[k]\\}_{k=0}^{3N-1}$ באמצעות $X^f(\\theta)$. האם קיימים איברים כלשהם של $\\{Y^d[k]\\}_{k=0}^{3N-1}$ שזהים לאיברים אחרים כלשהם בסדרה $\\{X^d[k]\\}_{k=0}^{N-1}$? הוכיחו.",
+     "box": [
+      130,
+      350,
+      780,
+      430
+     ],
+     "lines": 2,
+     "solution": "**מוסכמות:** $X^f(\\theta)=\\sum_nx[n]e^{-j\\theta n}$ ($\\theta$ ברד'/דגימה), $X^d[k]=\\sum_{n=0}^{N-1}x[n]e^{-j2\\pi kn/N}$, $W_N=e^{j2\\pi/N}$.\n\n**ביטוי.** $y[n]=x[n]$ עבור $0\\le n\\le N-1$ ואפס אחרת, לכן:\n\n$$Y^d[k]=\\sum_{n=0}^{3N-1}y[n]e^{-j\\frac{2\\pi}{3N}kn}=\\sum_{n=0}^{N-1}x[n]e^{-j\\theta n}\\Big|_{\\theta=\\frac{2\\pi k}{3N}}=X^f\\!\\left(\\frac{2\\pi k}{3N}\\right),\\quad k=0,\\dots,3N-1$$\n\nכלומר ריפוד באפסים הוא דגימה של ה-DTFT של $x$ בצפיפות גדולה פי 3.\n\n**איברים זהים.** כן. עבור $k=3m$, $m=0,\\dots,N-1$:\n\n$$Y^d[3m]=X^f\\!\\left(\\frac{2\\pi\\cdot3m}{3N}\\right)=X^f\\!\\left(\\frac{2\\pi m}{N}\\right)=X^d[m]$$\n\n(השוויון האחרון כי $X^d[m]$ הוא בדיוק דגימה של אותו DTFT ב-$2\\pi m/N$.) לכן כל שלישי איבר של $Y^d$ (האיברים באינדקסים $0,3,6,\\dots,3N-3$) שווה לאיבר של $X^d$. שאר האיברים ($k$ שאינו כפולה של 3) הם ערכי ביניים (אינטרפולציה של ה-DTFT) ובאופן כללי אינם שווים לאיבר כלשהו של $X^d$.\n\n**בדיקה:** $N=1$, $x[0]=a$: $Y^d[k]=a$ לכל $k$, ו-$Y^d[0]=X^d[0]=a$ ✓."
+    },
+    {
+     "label": "ב",
+     "points": 8,
+     "text": "נסמן ב-$\\underline X^d$ ו-$\\underline Y^d$ וקטורים המכילים את איברי הסדרות $\\{X^d[k]\\}_{k=0}^{N-1}$ ו-$\\{Y^d[k]\\}_{k=0}^{3N-1}$ בהתאמה. מצאו מטריצה $\\underline{\\underline A}$ כך שמתקיים הקשר המטריצי $\\underline Y^d=\\underline{\\underline A}\\,\\underline X^d$ (ניתן להביע אותה כמכפלת מטריצות).",
+     "box": [
+      130,
+      433,
+      780,
+      520
+     ],
+     "lines": 3,
+     "solution": "**מוסכמות:** $F_N$ היא מטריצת ה-DFT, $[F_N]_{p,q}=W_N^{-pq}=e^{-j2\\pi pq/N}$, ומתקיים $F_N^HF_N=NI$, כלומר $F_N^{-1}=\\frac1NF_N^H$.\n\n**פירוק לשלבים.**\n\n1. מ-$\\underline X^d$ חוזרים לזמן: $\\underline x=F_N^{-1}\\underline X^d=\\frac1NF_N^H\\underline X^d$ (וקטור באורך $N$).\n2. ריפוד באפסים: $\\underline y=\\begin{bmatrix}I_N\\\\0_{N\\times N}\\\\0_{N\\times N}\\end{bmatrix}\\underline x$ (וקטור באורך $3N$).\n3. DFT באורך $3N$: $\\underline Y^d=F_{3N}\\,\\underline y$.\n\nמכפילים:\n\n$$\\underline Y^d=F_{3N}\\begin{bmatrix}I_N\\\\0\\\\0\\end{bmatrix}\\frac1NF_N^H\\,\\underline X^d\\quad\\Longrightarrow\\quad \\underline{\\underline A}=\\frac1N\\,F_{3N}\\begin{bmatrix}F_N^H\\\\0_{N\\times N}\\\\0_{N\\times N}\\end{bmatrix}\\in\\mathbb C^{3N\\times N}$$\n\n(ובצורה שקולה: $\\underline{\\underline A}$ היא $\\frac1N$ כפול $N$ העמודות הראשונות של $F_{3N}$, כפול $F_N^H$.)\n\n**בדיקה ממדים:** $(3N\\times3N)(3N\\times N)(N\\times N)$ נותן $3N\\times N$ ✓, והכפלה ב-$\\underline X^d$ באורך $N$ נותנת וקטור באורך $3N$ ✓."
+    },
+    {
+     "label": "ג",
+     "points": 9,
+     "text": "מצאו איבר כללי של המטריצה $\\left[\\underline{\\underline A}\\right]_{p,q}$ שמצאתם, כאשר $p=0,\\dots,3N-1$ ו-$q=0,\\dots,N-1$. הסבירו כיצד התוצאה שקיבלת עולה בקנה אחד עם תוצאת סעיף א'.",
+     "box": [
+      130,
+      521,
+      780,
+      586
+     ],
+     "lines": 2,
+     "solution": "**מוסכמות:** $W_N=e^{j2\\pi/N}$, $[F_{3N}]_{p,r}=W_{3N}^{-pr}$, $[F_N^H]_{r,q}=W_N^{rq}$. נשתמש בנוסחת האיבר הכללי של מכפלה ובסכום הסדרה ההנדסית מדף העזר.\n\n**איבר כללי.** מכיוון שלשורות $r\\ge N$ של המטריצה המרופדת יש אפסים, הסכום רץ רק על $r=0,\\dots,N-1$:\n\n$$[A]_{p,q}=\\frac1N\\sum_{r=0}^{N-1}W_{3N}^{-pr}\\,W_N^{rq}=\\frac1N\\sum_{r=0}^{N-1}e^{-j\\frac{2\\pi}{N}r\\left(\\frac p3-q\\right)}$$\n\n(כי $W_{3N}^{-pr}=e^{-j\\frac{2\\pi}{N}r\\frac p3}$.) זהו סכום הנדסי עם $\\rho=e^{-j\\frac{2\\pi}{N}\\left(\\frac p3-q\\right)}$:\n\n- אם $\\frac p3-q$ שלם, כלומר $p=3m$: $\\rho^N=1$. אם $\\rho=1$ (כלומר $m=q$) הסכום הוא $N$, אחרת $\\rho\\ne1$ ו-$\\rho^N=1$ נותן 0 (כי $|m-q|<N$). לכן\n\n$$[A]_{3m,q}=\\delta[m-q]$$\n\n- אם $p$ אינו כפולה של 3: $\\rho^N=e^{-j2\\pi(p/3-q)}=e^{-j2\\pi p/3}\\neq1$, ולכן\n\n$$[A]_{p,q}=\\frac1N\\cdot\\frac{1-e^{-j2\\pi p/3}}{1-e^{-j\\frac{2\\pi}{3N}(p-3q)}}$$\n\n**התאמה לסעיף א'.** השורות $p=3m$ של $A$ הן שורות יחידה (במיקום $q=m$), כלומר $Y^d[3m]=X^d[m]$, בדיוק התוצאה של סעיף א'. שאר השורות ($p$ לא כפולה של 3) מערבות את כל $X^d[q]$ במשקלים מרוכבים (גרעין דיריכלה): הן מבצעות אינטרפולציה של ה-DTFT בין הנקודות המקוריות, ולכן ערכיהן אינם שווים בדרך כלל לאיברי $X^d$.\n\n**בדיקה:** $p=1,q=0$: $[A]_{1,0}=\\frac1N\\sum_re^{-j2\\pi r/(3N)\\cdot1}$. מהנוסחה: $\\frac1N\\frac{1-e^{-j2\\pi/3}}{1-e^{-j2\\pi/(3N)}}$ ✓ (אותה סדרה הנדסית)."
     }
    ]
   },
   {
    "number": 3,
    "points": 20,
+   "stem": "",
+   "figures": [],
    "topics": [
-    "t10",
     "t6",
+    "t5",
     "t7"
    ],
-   "stem": "נתון האות $x[n]=\\sin(\\theta_0n)$ עבור $0\\le n\\le N-1$ (חלון מלבני באורך $N$; מחוץ לחלון האות מתאפס), ו-$X^d[k]$ הוא ה-DFT בן $N$ נקודות שלו. נסמן ב-$W_N^f(\\theta)$ את ה-DTFT של החלון המלבני באורך $N$ ($w[n]=1$ עבור $0\\le n\\le N-1$).",
-   "figures": [],
    "regions": [
     {
-     "page": 103,
+     "page": 3,
      "view": [
-      861,
-      3903
+      910,
+      1287
      ],
      "box": [
-      380,
-      45,
-      820,
-      115
+      300,
+      738,
+      780,
+      770
      ]
     }
    ],
@@ -177,54 +175,67 @@
     {
      "label": "א",
      "points": 10,
-     "text": "בטאו את $X^d[k]$ באמצעות $W_N^f(\\theta)$ ומצאו תנאי על $\\theta_0$ כך שלא תתקבל זליגה ספקטרלית (כל אקספוננט ייתן הלם בודד).",
+     "text": "(10 נק') נתון אות $\\{x[n]\\}_{n=0}^{N-1}$ באורך $N$: $x[n]=\\sin(\\theta_0n),\\ n=0,\\dots,N-1$ בעל התמרת DFT שנסמנה $X^d[k]$. מצאו תנאי על $\\theta_0$ (כתלות ב-$N$) כך שיתקיים $X^d[k]=0$ ב-$N-2$ נקודות בדיוק. יש להציג פיתוח מלא.",
      "box": [
-      40,
-      115,
-      820,
-      1060
+      130,
+      775,
+      780,
+      905
      ],
-     "lines": 1,
-     "review": "נוסח שוחזר מהפתרון (הסטודנט כותב 'נמצא' והגיע ל-$\\theta_0=2\\pi l/N$); ייתכן שהשאלה דיברה על 'הלם יחיד' או על 'מספר שלם של מחזורים'.",
-     "solution": "**מוסכמות.** $W_N=e^{j2\\pi/N}$ (DFT: $X^d[k]=\\sum x[n]W_N^{-nk}$); $\\theta\\in\\mathbb R$ בתדר רדיאנים/דגימה.\n\n**ביטוי.** $x[n]=w[n]\\cdot\\frac1{2j}\\big(e^{j\\theta_0n}-e^{-j\\theta_0n}\\big)$. הכפלה ב-$e^{\\pm j\\theta_0n}$ מזיזה את ה-DTFT, ולכן\n$$X^f(\\theta)=\\frac1{2j}\\Big[W_N^f(\\theta-\\theta_0)-W_N^f(\\theta+\\theta_0)\\Big],\\qquad W_N^f(\\theta)=\\sum_{n=0}^{N-1}e^{-j\\theta n}=e^{-j\\theta\\frac{N-1}2}\\frac{\\sin(N\\theta/2)}{\\sin(\\theta/2)}.$$\nה-DFT הוא דגימה של ה-DTFT ב-$\\theta=\\frac{2\\pi k}N$:\n$$X^d[k]=\\frac1{2j}\\Big[W_N^f\\!\\Big(\\tfrac{2\\pi k}N-\\theta_0\\Big)-W_N^f\\!\\Big(\\tfrac{2\\pi k}N+\\theta_0\\Big)\\Big]$$\n(בגלל מחזוריות $2\\pi$ אפשר לכתוב גם $W_N^f\\big(\\tfrac{2\\pi k}{N}-(2\\pi-\\theta_0)\\big)$ בגורם השני).\n\n**תנאי לאי-זליגה.** ל-$W_N^f$ יש אפסים בכל כפולה שלמה שאינה אפס של $\\frac{2\\pi}N$, וערך $N$ ב-0:\n$$W_N^f\\!\\Big(\\tfrac{2\\pi m}N\\Big)=N\\,\\delta[((m))_N].$$\nאם $\\theta_0=\\frac{2\\pi l}N$ עם $l$ שלם ($1\\le l\\le N-1$), הנקודות הנדגמות $\\frac{2\\pi k}N\\mp\\theta_0=\\frac{2\\pi(k\\mp l)}N$ נופלות בדיוק על האפסים (או על השיא), ומתקבל\n$$X^d[k]=\\frac N{2j}\\Big(\\delta[((k-l))_N]-\\delta[((k+l))_N]\\Big).$$\nכל אחד משני האקספוננטים נותן הלם בודד – בלי זליגה לשאר הקבצים.\n$$\\boxed{\\theta_0=\\frac{2\\pi l}{N},\\ l\\in\\mathbb Z}\\quad(\\text{מספר שלם של מחזורים בחלון}).$$\n\n**בדיקה.** עבור $0<l<\\frac N2$ ההלמים בקבצים $k=l$ (ערך $\\frac N{2j}$) ו-$k=N-l$ (ערך $-\\frac N{2j}$) – אות ממשי, ולכן סימטריה צמודה. עבור $l=0,\\frac N2$ האות $\\sin(\\theta_0n)\\equiv0$. אם $\\theta_0$ אינו מהצורה הזו הדגימות אינן על האפסים ויש זליגה."
+     "lines": 5,
+     "solution": "**מוסכמות:** $X^d[k]=\\sum_{n=0}^{N-1}x[n]e^{-j2\\pi kn/N}$, $\\theta_k=2\\pi k/N$.\n\n**פיתוח.** $x[n]=\\frac{1}{2j}\\left(e^{j\\theta_0n}-e^{-j\\theta_0n}\\right)$. נגדיר $E(\\varphi)=\\sum_{n=0}^{N-1}e^{-j\\varphi n}=e^{-j\\varphi\\frac{N-1}{2}}\\frac{\\sin(N\\varphi/2)}{\\sin(\\varphi/2)}$ (סכום הנדסי, גרעין דיריכלה). אז:\n\n$$X^d[k]=\\frac1{2j}\\Big[E(\\theta_k-\\theta_0)-E(\\theta_k+\\theta_0)\\Big]$$\n\n**כיוון ראשון (מספיק).** אם $\\theta_0=\\frac{2\\pi}{N}m$ עם $m$ שלם, אז $E(\\theta_k-\\theta_0)=N\\delta[((k-m))_N]$ ו-$E(\\theta_k+\\theta_0)=N\\delta[((k+m))_N]$: כל איבר מרוכז בבין אחד בלבד, ו:\n\n$$X^d[m]=\\frac{N}{2j},\\qquad X^d[N-m]=-\\frac{N}{2j}$$\n\nושאר $N-2$ הנקודות הן אפס. הנקודות $m$ ו-$N-m$ שונות זו מזו ($m\\not\\equiv-m \\pmod N$) בדיוק כאשר $2m$ אינו כפולה של $N$, כלומר $\\theta_0=2\\pi m/N\\notin\\pi\\mathbb Z$. (אם $\\theta_0\\in\\pi\\mathbb Z$ אז $x[n]\\equiv0$ וכל $N$ הנקודות אפס.)\n\n**כיוון שני (הכרחי).** אם $\\theta_0\\notin\\frac{2\\pi}{N}\\mathbb Z$, אז $\\sin(N\\varphi/2)\\ne0$ ב-$\\varphi=\\theta_k\\mp\\theta_0$ (כי $\\sin(\\pi k\\mp N\\theta_0/2)\\neq0$), ושני האיברים בסוגריים שונים מאפס. כדי ש-$X^d[k]=0$ צריך שיתקיים $E(\\theta_k-\\theta_0)=E(\\theta_k+\\theta_0)$. הגדלים שווים רק אם $|\\sin\\frac{\\theta_k-\\theta_0}{2}|=|\\sin\\frac{\\theta_k+\\theta_0}{2}|$ (המונים $|\\sin(N\\varphi/2)|$ שווים), כלומר $\\sin\\frac{\\theta_k}{2}\\cos\\frac{\\theta_0}{2}=0$ או $\\cos\\frac{\\theta_k}2\\sin\\frac{\\theta_0}2=0$. אלה מתקיימים, עבור $\\theta_0\\notin\\pi\\mathbb Z$, רק ב-$k=0$ וב-$k=N/2$ (כש-$N$ זוגי). כלומר לכל היותר 2 אפסים, ומספר האפסים $N-2$ אפשרי רק עבור $N\\le4$; לכל $N\\ge5$ (המקרה המעניין) זה אפשרי רק בתנאי שנמצא.\n\n**תנאי סופי:** $\\theta_0=\\dfrac{2\\pi}{N}m$ עם $m\\in\\mathbb Z$ ו-$m\\notin\\frac N2\\mathbb Z$ (כלומר $\\theta_0$ כפולה שלמה של $2\\pi/N$ שאינה כפולה של $\\pi$). אז בדיוק שתי נקודות אינן אפס: $k=m\\bmod N$ ו-$k=N-m \\bmod N$.\n\n**בדיקה:** $N=8$, $\\theta_0=2\\pi/8$: $x[n]=\\sin(\\pi n/4)$, ה-DFT מרוכז ב-$k=1,7$ ✓ ($N-2=6$ אפסים)."
     },
     {
      "label": "ב",
      "points": 10,
-     "text": "נתון $y[n]$ באורך $N$ ו-$L$ המחלק את $N$; נסמן $M=N/L$. נגדיר $z[n]=e^{-j\\theta_0Ln}\\,y[Ln]$ עבור $n=0,\\ldots,M-1$, כאשר $\\theta_0$ מקיים את התנאי שנמצא בסעיף א'. בטאו את $Z^d[k]$ ($M$ נקודות) באמצעות $Y^d[k]$.",
+     "text": "(10 נק') כעת נתון אות $\\{y[n]\\}_{n=0}^{N-1}$ באורך $N$, בעל התמרת DFT שנסמנה $Y^d[k]$. מגדירים אות נוסף $\\{z[n]\\}_{n=0}^{M-1}$ באורך $M$, בעל התמרת $Z^d[k]$ DFT, המוגדר להיות: $z[n]=e^{-j\\theta_1Ln}\\,y[L\\cdot n],\\ n=0,\\dots,M-1$ כאשר $L=\\frac NM$ שלם חיובי ($M<N$). נניח כי $\\theta_1$ מקיים את התנאי שמצאתם בסעיף א' עבור $\\theta_0$. מצאו ביטוי ל-$Z^d[k]$ כתלות ב-$Y^d[k]$.",
      "box": [
-      40,
-      1060,
-      820,
-      3302
+      130,
+      908,
+      780,
+      1050
      ],
-     "lines": 1,
-     "review": "הנוסח שוחזר מכתב היד: סימן המעריך ($-j\\theta_1Ln$ או $-j\\theta_0Ln$), אורכי האותות והשיוך ל-$\\theta_0$ מסעיף א' אינם בטוחים.",
-     "solution": "**הנחות.** $y[n]$ באורך $N$ ($n=0..N-1$) עם DFT $Y^d[k]$ בן $N$ נקודות; $L$ מחלק של $N$, $M=N/L$; $\\theta_0=\\frac{2\\pi l}{N}$ (התנאי מסעיף א'); $z[n]$ מוגדר עבור $n=0,\\ldots,M-1$ ו-$Z^d[k]$ הוא DFT בן $M$ נקודות.\n\n**מודולציה.** $\\theta_0L=\\frac{2\\pi lL}{N}=\\frac{2\\pi l}{M}$, ולכן $z[n]=y[Ln]\\,e^{-j\\frac{2\\pi l}{M}n}=y[Ln]\\,W_M^{\\,ln}$.\n\n**DFT של $z$.** נסמן $g[n]=y[Ln]$ ו-$G^d[k]$ ה-DFT שלו בן $M$ נקודות:\n$$Z^d[k]=\\sum_{n=0}^{M-1}g[n]\\,W_M^{ln}W_M^{-nk}=\\sum_{n=0}^{M-1}g[n]\\,W_M^{-n(k-l)}=G^d\\big[((k-l))_M\\big].$$\n(הזזה מעגלית ימינה ב-$l$. אם המעריך בשאלה המקורית הוא $e^{+j2\\pi ln/M}$ מתקבל $((k+l))_M$.)\n\n**דצימציה בזמן = קיפול ב-DFT.** \n$$\\sum_{r=0}^{L-1}Y^d[k+rM]=\\sum_{m=0}^{N-1}y[m]W_N^{-mk}\\sum_{r=0}^{L-1}W_L^{-mr}=L\\sum_{n=0}^{M-1}y[Ln]W_N^{-Lnk}=L\\,G^d[k]$$\n(כי $\\sum_rW_L^{-mr}=L$ רק כש-$L\\mid m$, ואחרת 0; ו-$W_N^{-Lnk}=W_M^{-nk}$). לכן $G^d[k]=\\frac1L\\sum_{r=0}^{L-1}Y^d[k+rM]$.\n\n**תשובה.**\n$$\\boxed{Z^d[k]=\\frac1L\\sum_{r=0}^{L-1}Y^d\\big[((k-l))_M+rM\\big],\\qquad k=0,\\ldots,M-1}$$\nכלומר: מקפלים את $Y^d$ ל-$M$ נקודות (ממוצע של $L$ עותקים), ואז מזיזים מעגלית ב-$l$.\n\n**בדיקות.** $L=1$ ($M=N$): $Z^d[k]=Y^d[((k-l))_N]$ – הזזה מעגלית טהורה, כצפוי ממודולציה. $l=0$: $Z^d$ הוא ה-DFT של האות המדוצם, הממוצע של העותקים (aliasing) – ללא הגורם $LM$.\n\n*הערה: בפתרון הסרוק התקבל $Z^d[k]=LM\\,Y^d[\\ldots]$ והבודק ציין שהנרמול שגוי (9 מתוך 10); הנרמול הנכון הוא $\\frac1L$. סימן ההזזה ($k-l$ או $k+l$) תלוי בסימן המעריך שבשאלה המקורית, שאינו ודאי – ראו לבדיקה ידנית.*"
+     "lines": 5,
+     "solution": "**מוסכמות:** $DFT$ באורך $M$ עבור $z$ ובאורך $N$ עבור $y$; $((\\cdot))_N$ מציין אינדקס מודולו $N$.\n\n**תנאי $\\theta_1$.** מסעיף א': $\\theta_1=\\frac{2\\pi}{N}k_1$ עם $k_1$ שלם. אז $e^{-j\\theta_1Ln}=e^{-j\\frac{2\\pi}{N}k_1Ln}=e^{-j\\frac{2\\pi}{M}k_1n}$ (כי $L/N=1/M$).\n\n**פיתוח.**\n\n$$Z^d[k]=\\sum_{n=0}^{M-1}y[Ln]\\,e^{-j\\frac{2\\pi}{M}k_1n}e^{-j\\frac{2\\pi}{M}kn}=\\sum_{n=0}^{M-1}y[Ln]\\,e^{-j\\frac{2\\pi}{M}(k+k_1)n}$$\n\nנציב את ה-DFT ההפוך $y[Ln]=\\frac1N\\sum_{k'=0}^{N-1}Y^d[k']e^{j\\frac{2\\pi}{N}k'Ln}=\\frac1N\\sum_{k'}Y^d[k']e^{j\\frac{2\\pi}{M}k'n}$:\n\n$$Z^d[k]=\\frac1N\\sum_{k'=0}^{N-1}Y^d[k']\\sum_{n=0}^{M-1}e^{j\\frac{2\\pi}{M}(k'-k-k_1)n}=\\frac MN\\sum_{k'=0}^{N-1}Y^d[k']\\;\\delta\\big[((k'-k-k_1))_M\\big]$$\n\nהסכום הפנימי שווה $M$ כאשר $k'\\equiv k+k_1\\pmod M$ ו-0 אחרת. בתחום $0\\le k'<N$ יש $L=N/M$ ערכי $k'$ כאלה: $k'=((k+k_1))_N$ בתוספת $rM$. לכן:\n\n$$\\boxed{Z^d[k]=\\frac1L\\sum_{r=0}^{L-1}Y^d\\big[((k+k_1+rM))_N\\big],\\quad k=0,\\dots,M-1}$$\n\n(שקול לצורה של הפתרון הסרוק $\\frac MN\\sum_{\\tilde k}\\tilde Y^d[k+k_1+M\\tilde k]$ עם הרחבה מחזורית של $Y^d$.) כלומר: דצימציה בזמן פי $L$ נותנת aliasing בתדר (סכום $L$ העתקים של ה-DFT, מוזזים ב-$M$), והכפל באקספוננט מזיז את הספקטרום ב-$k_1$ נקודות.\n\n**בדיקה:** $L=1$ ($M=N$) נותן $Z^d[k]=Y^d[((k+k_1))_N]$, כלומר הזזה מעגלית בלבד ✓. $k_1=0$, $L=2$: $Z^d[k]=\\frac12(Y^d[k]+Y^d[k+M])$, התוצאה המוכרת של דצימציה פי 2 ✓."
     }
    ]
   },
   {
    "number": 4,
    "points": 25,
+   "stem": "מהנדסת מעוניינת לפתח רכיב \"FFT4\" המחשב התמרת DFT לאות כניסה $\\{x[n]\\}_{n=0}^{3}$ באורך $N=4$. נסמן ב-$X^d[k]$ את התמרת DFT של $x[n]$.",
+   "figures": [
+    "איור 2: המחשה לרכיב \"Mult j\" – מלבן עם הכיתוב Mult j; כניסה $z$ משמאל ויציאה $j\\cdot z$ מימין."
+   ],
    "topics": [
     "t8",
     "t6"
    ],
-   "stem": "נתונה סדרה $x[n]$ ו-$X^d[k]$ ה-DFT שלה. מסמנים $W_N=e^{j2\\pi/N}$, כך ש-$X^d[k]=\\sum_{n=0}^{N-1}x[n]W_N^{-nk}$. בשאלה בונים את אלגוריתם ה-FFT בפירוק רדיקס-2 (דצימציה בזמן).",
-   "figures": [],
    "regions": [
     {
-     "page": 104,
+     "page": 4,
      "view": [
-      858,
-      2606
+      910,
+      1287
      ],
      "box": [
-      380,
-      45,
-      820,
-      110
+      130,
+      100,
+      780,
+      200
+     ]
+    },
+    {
+     "page": 4,
+     "view": [
+      910,
+      1287
+     ],
+     "box": [
+      350,
+      560,
+      570,
+      655
      ]
     }
    ],
@@ -232,44 +243,41 @@
     {
      "label": "א",
      "points": 7,
-     "text": "פתחו את ה-DFT באורך $N=4$ בפירוק זוגי/אי-זוגי (רדיקס-2) וכתבו במפורש את $X^d[0],X^d[1],X^d[2],X^d[3]$ באמצעות $x[0],\\ldots,x[3]$.",
+     "text": "פתחו ביטוי פשוט ל-$X^d[k]$ כתלות ב-$x[n]$ עבור $k=0,1,2,3$.",
      "box": [
-      40,
-      110,
-      820,
-      722
+      130,
+      208,
+      780,
+      231
      ],
      "lines": 1,
-     "review": "נוסח שוחזר מהפתרון; לא ידוע אם השאלה ביקשה במפורש את ארבע המשוואות או רק את הפירוק.",
-     "solution": "**מוסכמות.** $W_N=e^{j2\\pi/N}$, $W_4^{-1}=-j$, $W_4^{-2}=-1=W_2^{-1}$.\n\n**פירוק זוגי/אי-זוגי** ($N=4$):\n$$X^d[k]=\\sum_{n=0}^{1}x[2n]W_4^{-2nk}+W_4^{-k}\\sum_{n=0}^{1}x[2n+1]W_4^{-2nk}=F_0[k]+W_4^{-k}F_1[k],$$\nכאשר, בגלל $W_4^{-2nk}=W_2^{-nk}$, $F_0[k]$ ו-$F_1[k]$ הם DFT בני 2 נקודות של $\\{x[0],x[2]\\}$ ו-$\\{x[1],x[3]\\}$ (מחזוריים ב-$k$ עם מחזור 2):\n$$F_0[k]=x[0]+(-1)^kx[2],\\qquad F_1[k]=x[1]+(-1)^kx[3].$$\n\n**כתיבה מפורשת.**\n$$X^d[0]=x[0]+x[2]+x[1]+x[3]$$\n$$X^d[1]=\\big(x[0]-x[2]\\big)-j\\big(x[1]-x[3]\\big)$$\n$$X^d[2]=\\big(x[0]+x[2]\\big)-\\big(x[1]+x[3]\\big)$$\n$$X^d[3]=\\big(x[0]-x[2]\\big)+j\\big(x[1]-x[3]\\big)$$\n(עבור $k=3$: $W_4^{-3}=j$ ו-$F_1[3]=F_1[1]=x[1]-x[3]$.)\n\n**בדיקה.** $x=[1,0,0,0]\\Rightarrow X^d[k]=1$ לכל $k$ ✓. $x=[0,1,0,0]\\Rightarrow X^d=[1,-j,-1,j]=W_4^{-k}$ ✓."
+     "solution": "**מוסכמות:** $W_N=e^{j2\\pi/N}$ (כמו בדף העזר), גרעין ה-DFT הוא $W_N^{-nk}$, ו-$W_4=e^{j\\pi/2}=j$, לכן $W_4^{-1}=-j$.\n\n$$X^d[k]=\\sum_{n=0}^{3}x[n]\\,W_4^{-nk}=\\sum_{n=0}^3x[n]\\,(-j)^{nk}$$\n\nחזקות של $-j$: $(-j)^0=1$, $(-j)^1=-j$, $(-j)^2=-1$, $(-j)^3=j$ (ומחזור 4). לכן:\n\n$$\\begin{aligned}X^d[0]&=x[0]+x[1]+x[2]+x[3]\\\\X^d[1]&=x[0]-j\\,x[1]-x[2]+j\\,x[3]\\\\X^d[2]&=x[0]-x[1]+x[2]-x[3]\\\\X^d[3]&=x[0]+j\\,x[1]-x[2]-j\\,x[3]\\end{aligned}$$\n\nכלומר $\\underline X^d=F_4\\underline x$ עם $F_4=\\begin{bmatrix}1&1&1&1\\\\1&-j&-1&j\\\\1&-1&1&-1\\\\1&j&-1&-j\\end{bmatrix}$.\n\n**בדיקה:** עבור $x=\\delta[n]$ כל $X^d[k]=1$ ✓; עבור $x[n]=1$ (קבוע): $X^d[0]=4$ והשאר 0 ✓."
     },
     {
      "label": "ב",
      "points": 10,
-     "text": "שרטטו דיאגרמת זרימה (פרפרים) של FFT באורך 4.",
+     "text": "לרשות המהנדסת שני סוגי רכיבים:\n- סוכם/מחבר ($\\oplus$) – רכיב המאפשר חיבור או חיסור בין שתי כניסות.\n- Mult $j$ – רכיב המממש הכפלה ב-$j$ (ראו איור 2).\nבאמצעות שני הרכיבים הללו **בלבד** בטאו את $X^d[k]$ עבור $k=0,1,2,3$ ושרטטו דיאגרמת בלוקים למימוש הרכיב. אין להשתמש ברכיבים נוספים. רמז: חשבו מהו ערכו של הטווידל $W_4$.",
      "box": [
-      40,
-      722,
-      820,
-      1050
+      130,
+      233,
+      780,
+      392
      ],
-     "lines": 1,
-     "review": "נוסח שוחזר מהדיאגרמה בפתרון (10 נקודות לפי דוח הציון); יתכן שהשאלה דרשה גם פירוט נוסף.",
-     "solution": "**מבנה.** שני שלבים; כל פרפר מחשב סכום והפרש של שני ערכים.\n\n**שלב 1 (שני DFT בני 2 נקודות, על $x[0],x[2]$ ועל $x[1],x[3]$):**\n$$a_0=x[0]+x[2],\\quad a_1=x[0]-x[2],\\quad b_0=x[1]+x[3],\\quad b_1=x[1]-x[3]$$\n(כלומר $F_0=(a_0,a_1)$, $F_1=(b_0,b_1)$.)\n\n**שלב 2 (פרפרים עם מכפלה ב-$W_4^{-k}$ על הענף התחתון):**\n$$X^d[0]=a_0+b_0,\\quad X^d[2]=a_0-b_0,\\quad X^d[1]=a_1+(-j)\\,b_1,\\quad X^d[3]=a_1-(-j)\\,b_1.$$\n\n**דיאגרמת הזרימה** (כניסות בסדר $x[0],x[2],x[1],x[3]$ – סדר ביט-הפוך – ויציאות בסדר טבעי; חץ עם $+$ / $-$ = חיבור / חיסור):\n```\nx[0] ──(+)──a0──(+)────────────── X[0]      (פרפר עליון: a0+b0)\nx[2] ──(-)──a1──┼──(+)─────────── X[1]      (a1 + (-j)b1)\nx[1] ──(+)──b0──(-)────────────── X[2]      (a0 - b0)\nx[3] ──(-)──b1──[×(-j)]──(-)───── X[3]      (a1 - (-j)b1)\n```\nבשלב 1 הפרפרים הם $(x[0],x[2])\\to(a_0,a_1)$ ו-$(x[1],x[3])\\to(b_0,b_1)$; בשלב 2 הפרפרים הם $(a_0,b_0)\\to(X[0],X[2])$ ו-$(a_1,-jb_1)\\to(X[1],X[3])$. אם הכניסות נקראות בסדר טבעי $x[0],x[1],x[2],x[3]$ יש להצליב את שני ענפי הכניסה האמצעיים, כפי שנעשה בשרטוט הסרוק.\n\n**ספירה.** 8 חיבורים/חיסורים מרוכבים ומכפלה אחת ב-$-j$ (שהיא החלפת חלק ממשי ומדומה עם סימן – לא מכפלה \"אמיתית\").\n\n**בדיקה.** הצבת $a,b$ בשלב 2 נותנת בדיוק את ארבע המשוואות מסעיף א'."
+     "lines": 7,
+     "solution": "**מוסכמות:** רכיבים מותרים: סוכם/מחסר ושני כניסות, ו-Mult $j$. נשתמש ב-$W_4=j$ ו-$W_4^{-1}=-j$.\n\n**שימוש בסימטריה.** מקבצים את הזוגות (במקום 4 סכומים בני 4 איברים):\n\n$$a=x[0]+x[2],\\quad b=x[0]-x[2],\\quad c=x[1]+x[3],\\quad d=x[1]-x[3]$$\n\nאז מסעיף א':\n\n$$X^d[0]=a+c,\\qquad X^d[2]=a-c,\\qquad X^d[1]=b-j\\,d,\\qquad X^d[3]=b+j\\,d$$\n\n(בדיקה: $b-jd=x[0]-x[2]-jx[1]+jx[3]$ ✓ כמו $X^d[1]$; $b+jd=x[0]-x[2]+jx[1]-jx[3]$ ✓ כמו $X^d[3]$.)\n\n**דיאגרמת בלוקים (שלבים):**\n\n```\nx[0] --(+)--> a --(+)--> X[0]\nx[2] --(+)--/     \\-(-)-> X[2]      (a מצטרף עם c)\nx[1] --(+)--> c --/\nx[3] --(+)--/\n\nx[0] --(+)--> b ---------(+)--> X[3]\nx[2] --(-)--/        /\nx[1] --(+)--> d --> [Mult j] --+--(-)--> X[1]   (b - j d)\nx[3] --(-)--/                   \\--(+)--> X[3]  (b + j d)\n```\n\nכלומר: שלב 1 – ארבעה סוכמים מחשבים $a,b,c,d$ ($a,c$ בסימן +, ואילו $b,d$ כשאחת הכניסות בסימן מינוס). שלב 2 – $d$ עובר ב-Mult $j$ פעם אחת ונוצר $jd$. שלב 3 – ארבעה סוכמים: $a\\pm c$ ו-$b\\mp jd$. סה\"כ 8 פעולות חיבור/חיסור ורכיב Mult $j$ אחד, ללא כל כפל אחר."
     },
     {
      "label": "ג",
      "points": 8,
-     "text": "בנו FFT באורך $N=8$ משני בלוקי FFT באורך 4 (על $x[2n]$ ועל $x[2n+1]$), שרטטו את הדיאגרמה וציינו כמה מכפלות נדרשות.",
+     "text": "כעת, המהנדסת מעוניינת לפתח רכיב \"FFT8\" המחשב התמרת DFT **באורך 8**. לרשותה רכיב \"FFT4\" מסעיף ב' (גם אם לא הצלחתם לממשו) ושאר הרכיבים הנתונים. בנוסף, בסעיף זה ניתן להכפיל בטווידל פקטור $W_8^{-k}$. ממשו הרכיב \"FFT8\" עם מספר מינימלי של מכפלות בטווידל פקטור ושרטטו דיאגרמת בלוקים. כמה מכפלות בטווידל פקטור נדרשות?",
      "box": [
-      40,
-      1321,
-      820,
-      2330
+      130,
+      395,
+      780,
+      525
      ],
-     "lines": 1,
-     "review": "נוסח שוחזר מהפתרון והערת הבודק ('חסר התייחסות למספר מכפלות'); ייתכן שהשאלה ביקשה ספירת מכפלות באופן מפורש.",
-     "solution": "**מוסכמות.** $W_8=e^{j2\\pi/8}$, כך ש-$W_8^{-1}=e^{-j\\pi/4}$, $W_8^{-2}=-j$, $W_8^{-3}=e^{-j3\\pi/4}$ ו-$W_8^{-(k+4)}=-W_8^{-k}$.\n\n**נוסחאות.** מפירוק לדגימות זוגיות ואי-זוגיות ($N=8$):\n$$X^d[k]=\\underbrace{\\sum_{n=0}^{3}x[2n]W_4^{-nk}}_{F_0[k]}+W_8^{-k}\\underbrace{\\sum_{n=0}^{3}x[2n+1]W_4^{-nk}}_{F_1[k]}$$\nכש-$F_0,F_1$ הם DFT בני 4 נקודות (מחזוריים ב-$k$ עם מחזור 4). עבור $k=0,1,2,3$:\n$$X^d[k]=F_0[k]+W_8^{-k}F_1[k],\\qquad X^d[k+4]=F_0[k]-W_8^{-k}F_1[k].$$\n\n**דיאגרמה.**\n```\nx[0],x[2],x[4],x[6] ──► [FFT-4] ──► F0[0..3] ─────────────┬──(+)──► X[0..3]\n                                                           │ ╲\nx[1],x[3],x[5],x[7] ──► [FFT-4] ──► F1[0..3] ──×W8^{-k}───┴──(-)──► X[4..7]\n                                                    (k=0: 1, k=1: W8^-1, k=2: W8^-2=-j, k=3: W8^-3)\n```\nכלומר: ארבעה פרפרים סופיים, שבכל אחד $F_0[k]$ מחובר ומחוסר מ-$W_8^{-k}F_1[k]$, כשהפלט העליון הוא $X[k]$ והתחתון $X[k+4]$.\n\n**ספירת מכפלות.**\n- שלב המיזוג: 4 מכפלות ב-$W_8^{-k}$, מהן $k=0$ טריוויאלית (×1) ו-$k=2$ היא ×$(-j)$ (החלפת חלקים) – נותרות **2 מכפלות מרוכבות אמיתיות**: $W_8^{-1}$ ו-$W_8^{-3}$.\n- כל FFT-4 מכיל רק מכפלה אחת ב-$-j$ (סעיף ב') – ללא מכפלות אמיתיות.\n- סה\"כ: לפי הנוסחה הכללית של רדיקס-2 $\\frac N2\\log_2N=12$ מכפלות כשסופרים גם את הטריוויאליות ($4$ בשלב המיזוג ו-$4$ בכל FFT-4), ורק **2** מכפלות מרוכבות לא טריוויאליות; לעומת $N^2=64$ ב-DFT ישיר.\n\n**בדיקה.** $x=\\delta[n-1]$: $F_0=0$, $F_1[k]=1$, ולכן $X[k]=W_8^{-k}$ ו-$X[k+4]=-W_8^{-k}=W_8^{-(k+4)}$ ✓.\n\n*הערה: בפתרון הסרוק הדיאגרמה נכונה, אך לא נספרו המכפלות (הבודק הוריד נקודה).*"
+     "lines": 5,
+     "solution": "**מוסכמות:** $W_8=e^{j2\\pi/8}$ (לפי דף העזר), לכן הגרעין הוא $W_8^{-nk}=e^{-j2\\pi nk/8}$.\n\n**פיצול רדיקס-2 (decimation in time).** נחלק את $x[n]$ לזוגיים ואי-זוגיים: $x_1[m]=x[2m]$ ו-$x_2[m]=x[2m+1]$ ($m=0..3$), ונחשב $F_1=\\mathrm{FFT4}\\{x_1\\}$ ו-$F_2=\\mathrm{FFT4}\\{x_2\\}$. אז, כמו בדף הנוסחאות:\n\n$$X^d[k]=F_1[k]+W_8^{-k}F_2[k],\\qquad X^d[k+4]=F_1[k]-W_8^{-k}F_2[k],\\qquad k=0,1,2,3$$\n\n(הנימוק: $e^{-j2\\pi(2m+1)k/8}=e^{-j2\\pi mk/4}\\,W_8^{-k}$ ו-$W_8^{-(k+4)}=-W_8^{-k}$, והמכפלה $W_8^{-k}F_2[k]$ מחושבת פעם אחת לשני הפלטים.)\n\n**דיאגרמה:** שני בלוקי FFT4 (אחד מקבל $x[0],x[2],x[4],x[6]$ והשני $x[1],x[3],x[5],x[7]$). פלטי $F_2[k]$ מוכפלים ב-$W_8^{-k}$, ואז לכל $k$ פרפר (butterfly): סוכם אחד נותן $X^d[k]$ וסוכם חיסור נותן $X^d[k+4]$.\n\n**מספר מכפלות מינימלי.** מכל ארבע המכפלות $W_8^{-k}F_2[k]$:\n\n- $k=0$: $W_8^0=1$, אין כפל.\n- $k=2$: $W_8^{-2}=-j$, ממומש ע\"י Mult $j$ וחיסור (במקום חיבור) בפרפר: $X^d[2]=F_1[2]-j\\,F_2[2]$ (כלומר $F_1[2]+(-j)F_2[2]$ עם $jF_2[2]$ ביציאת Mult $j$ ובסוכם בסימן -), ו-$X^d[6]=F_1[2]+jF_2[2]$. אין כפל בטווידל.\n- $k=1$: $W_8^{-1}=\\frac{1-j}{\\sqrt2}$ ו-$k=3$: $W_8^{-3}=\\frac{-1-j}{\\sqrt2}$ – כפל אמיתי בטווידל פקטור.\n\nלכן נדרשות **2 מכפלות בטווידל פקטור** (ב-$k=1$ וב-$k=3$). לא ניתן פחות, כי שני הערכים $W_8^{-1}F_2[1]$ ו-$W_8^{-3}F_2[3]$ הם כפל של נתונים שונים במספרים מרוכבים שאינם $\\pm1,\\pm j$. (ניתן גם לכתוב $W_8^{-3}=-j\\,W_8^{-1}$, אך עדיין נדרש כפל אחד לכל נתון.)\n\n**בדיקה:** עבור $x[n]=1$ לכל $n$: $F_1[0]=F_2[0]=4$, $X^d[0]=8$, $X^d[4]=0$; ושאר ה-$F$ אפסים ✓."
     }
    ]
   }
