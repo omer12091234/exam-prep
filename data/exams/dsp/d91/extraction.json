@@ -1,0 +1,403 @@
+{
+ "exam": {
+  "match_title": "מועד ב׳ סמסטר ב׳ 2025 (יקיר חדד) + פתרון",
+  "drive_file_id": "16t_5iBwooiXf3VrJL6vQrZWE7caUUF5A",
+  "source_title": "2025 סמסטר ב מועד ב פיתרון.pdf",
+  "lecturer": "פרופ' יקיר חדד",
+  "year": 2025,
+  "date": "2025-08-15",
+  "duration_minutes": 180,
+  "aids": "מחשבון, דף נוסחאות אישי",
+  "notes": "הקובץ (11 עמודים) כולל שאלון עם פתרון רשמי מוקלד. עמ' 1-3: פרק א' (6 שאלות ברירה, 30 נק', כ-5 נק' לכל שאלה; הניקוד לשאלה לא מודפס) – התשובות המסומנות בצהוב והסבר באדום הוסרו מהחיתוכים; עמ' 4-5: פרק ב' (שאלות פתוחות, 75 נק') ובתחתית עמ' 5 דף נוסחאות עזר (נוסחאות 1-4: Re/Im של אקספוננט, פרסבל, דטרמיננטה והפוכה של מטריצה 2x2); עמ' 6-11: פתרון רשמי. המספור באתר: שאלות 1-6 הן פרק א'; שאלה 7 היא שאלה 1 בפרק ב' (40 נק'); שאלה 8 היא שאלה 2 בפרק ב' (35 נק'). הפתרונות נכתבו מחדש ונבדקו מול הפתרון הרשמי; בשאלה 7 סעיף א' בפתרון הרשמי חסר הגורם $2\\pi$ בהתמרת האקספוננט המרוכב, ובסעיף ג' הפתרון הרשמי נותר כסכום אינסופי ואילו כאן נתונה צורה סגורה. הוסכם $\\mathrm{sinc}(u)=\\sin(\\pi u)/(\\pi u)$. בפתרון הרשמי של שאלה 8 נכתב 'נבטא את $X^d$' בסעיף ג' במקום $Y^d$ (טעות דפוס); בו נעשה שימוש בהגדרת DFT עם $W_N=e^{j2\\pi/N}$ ואילו כאן $W_N=e^{-j2\\pi/N}$ (התוצאות מתלכדות)."
+ },
+ "questions": [
+  {
+   "number": 1,
+   "topics": [
+    "t8"
+   ],
+   "stem": "",
+   "figures": [],
+   "regions": [
+    {
+     "page": 1,
+     "view": [
+      910,
+      1287
+     ],
+     "box": [
+      100,
+      462,
+      805,
+      485
+     ]
+    }
+   ],
+   "subs": [
+    {
+     "label": "",
+     "text": "רוצים לחשב התמרת DFT עבור אות באורך $N$. ממשים זאת בשתי שיטות: ע\"י אלגוריתם FFT בשיטת Radix-2 הנלמדה בכיתה וע\"י חישוב נאיבי.\nמה הסיבוכיות החישובית של כל אחת מהשיטות?\nא. $O(N^2)$ באלגוריתם FFT ו-$O(N^2\\log N)$ בחישוב נאיבי.\nב. $O((\\log N)^2)$ באלגוריתם FFT ו-$O(N^3\\log N)$ בחישוב נאיבי.\nג. $O(N\\log N)$ באלגוריתם FFT ו-$O(N^2)$ בחישוב נאיבי.\nד. $O(N)$ באלגוריתם FFT ו-$O(N^3)$ בחישוב נאיבי.",
+     "box": [
+      100,
+      489,
+      805,
+      696
+     ],
+     "lines": 7,
+     "solution": "**תשובה: ג.**\n\n**חישוב נאיבי (לפי ההגדרה).** $X^d[k]=\\sum_{n=0}^{N-1}x[n]W_N^{nk}$. כל אחד מ-$N$ ערכי התדר $k$ דורש $N$ מכפלות ו-$N-1$ חיבורים, ובסך הכול $N\\cdot N$ פעולות: $O(N^2)$.\n\n**FFT בשיטת Radix-2.** מפצלים DFT באורך $N$ לשני DFT באורך $N/2$ (על האיברים הזוגיים ועל האי-זוגיים) ומאחדים אותם ב-$N/2$ \"פרפרים\". לכן\n$$T(N)=2\\,T(N/2)+O(N)\\;\\Rightarrow\\;\\log_2 N \\text{ שלבים, בכל שלב } O(N)\\;\\Rightarrow\\;O(N\\log N).$$\n\n**למה האחרות שגויות.** (א) הופכת בין השיטות (ה-FFT לא יכול להיות איטי מהנאיבי). (ב) ו-(ד) מציגות חישוב נאיבי מסדר גבוה מ-$N^2$ שאין לו בסיס (יש רק $N^2$ מכפלות), ו-$O(N)$ ל-FFT נמוך מדי: ה-FFT מבצע $\\log_2 N$ שלבים של $N$ פעולות.\n\n**בדיקה:** עבור $N=1024$: נאיבי $\\approx 10^6$ מכפלות, FFT $\\approx 10^4$ ($N\\log_2N$)."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "topics": [
+    "t7",
+    "t5"
+   ],
+   "stem": "",
+   "figures": [],
+   "regions": [
+    {
+     "page": 1,
+     "view": [
+      910,
+      1287
+     ],
+     "box": [
+      100,
+      781,
+      805,
+      803
+     ]
+    }
+   ],
+   "subs": [
+    {
+     "label": "",
+     "text": "נתון אות $x[n]$ באורך $N$. מגדירים $x_a[n]$ ריפוד באפסים של $x[n]$ לכדי אורך $M$, כאשר $M>N$.\nמישור ה-DFT של האות $x_a[n]$ מהווה דגימה של מישור ה-DTFT של $x[n]$ לפי מרווחים:\nא. $\\frac{2\\pi}{M}$\nב. $\\frac{2\\pi}{N}$\nג. אין תלות ב-$M$\nד. אף תשובה לא נכונה.",
+     "box": [
+      100,
+      807,
+      805,
+      1002
+     ],
+     "lines": 6,
+     "solution": "**תשובה: א.**\n\n**מוסכמות:** $\\theta$ בדיד (rad/sample); $X^f(\\theta)=\\sum_n x[n]e^{-j\\theta n}$ היא ה-DTFT.\n\n**פיתוח.** ה-DFT באורך $M$ של $x_a[n]$:\n$$X_a^d[k]=\\sum_{n=0}^{M-1}x_a[n]e^{-j\\frac{2\\pi}{M}nk}=\\sum_{n=0}^{N-1}x[n]e^{-j\\frac{2\\pi}{M}nk}=X^f(\\theta)\\Big|_{\\theta=\\frac{2\\pi}{M}k},\\qquad k=0,\\dots,M-1,$$\nכי האפסים שנוספו ($n=N,\\dots,M-1$) אינם תורמים לסכום. כלומר ה-DFT הוא דגימה של אותו DTFT בנקודות במרווחים $\\frac{2\\pi}{M}$ (ככל ש-$M$ גדול יותר, הדגימה צפופה יותר).\n\n**למה האחרות שגויות.** (ב) $\\frac{2\\pi}{N}$ נכון רק בלי ריפוד ($M=N$). (ג) המרווח תלוי ישירות ב-$M$.\n\n**בדיקה:** $M=N$ נותן $\\frac{2\\pi}{N}$, ה-DFT הרגיל."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "topics": [
+    "t12"
+   ],
+   "stem": "",
+   "figures": [],
+   "regions": [
+    {
+     "page": 2,
+     "view": [
+      910,
+      1287
+     ],
+     "box": [
+      100,
+      99,
+      805,
+      123
+     ]
+    }
+   ],
+   "subs": [
+    {
+     "label": "",
+     "text": "נתון מסנן בעל תגובה להלם $h[n]=\\frac12u[n]-\\frac12u[n-5]$.\nאיזה מבין הטענות הבאות נכונה?\nא. המסנן הוא מסוג FIR ופאזה לינארית.\nב. המסנן הוא מסוג FIR ופאזה לא-לינארית.\nג. המסנן הוא מסוג IIR ולא יציב BIBO.\nד. אף תשובה אינה נכונה.",
+     "box": [
+      100,
+      126,
+      805,
+      306
+     ],
+     "lines": 6,
+     "solution": "**תשובה: א.**\n\n$u[n]-u[n-5]$ הוא חלון שווה ל-1 עבור $n=0,\\dots,4$ ואפס אחרת, ולכן\n$$h[n]=\\begin{cases}\\frac12,& n=0,\\dots,4\\\\ 0,&\\text{אחרת}\\end{cases}$$\n\n**FIR:** ל-$h[n]$ יש 5 מקדמים שאינם אפס בלבד (אורך סופי), ולכן המסנן FIR (ובפרט יציב BIBO תמיד, כי $\\sum|h[n]|=\\frac52<\\infty$). זה שולל את (ג).\n\n**פאזה לינארית:** המקדמים סימטריים סביב $n=2$: $h[n]=h[4-n]$. מסנן FIR סימטרי הוא בעל פאזה לינארית (מוכח בכיתה). במפורש:\n$$H^f(\\theta)=\\frac12\\sum_{n=0}^{4}e^{-j\\theta n}=\\frac12 e^{-j2\\theta}\\,\\frac{\\sin(5\\theta/2)}{\\sin(\\theta/2)}.$$\nהגורם הממשי $\\frac{\\sin(5\\theta/2)}{\\sin(\\theta/2)}$ מוסיף לכל היותר קפיצות של $\\pi$ בפאזה, והשאר הוא $e^{-j2\\theta}$ – פאזה לינארית (השהיה של 2 דגימות). זה שולל את (ב)."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "topics": [
+    "t11"
+   ],
+   "stem": "",
+   "figures": [],
+   "regions": [
+    {
+     "page": 2,
+     "view": [
+      910,
+      1287
+     ],
+     "box": [
+      100,
+      463,
+      805,
+      487
+     ]
+    }
+   ],
+   "subs": [
+    {
+     "label": "",
+     "text": "נתונה מערכת בזמן-בדיד סיבתית המתוארת ע\"י משוואת ההפרשים:\n$$y[n]=x[n]+\\frac14y[n-5]$$\nכאשר $x[n]$ הוא אות הכניסה ו-$y[n]$ הוא אות המוצא. איזה מבין הטענות הבאות נכונה:\nא. למערכת יש 5 אפסים המפוזרים בצורה אקראית על מעגל היחידה.\nב. למערכת יש 5 אפסים המפוזרים בצורה אחידה על פני מעגל ברדיוס $0.25^{1/5}$.\nג. מערכת יש 5 אפסים המפוזרים בצורה אחידה על פני מעגל ברדיוס $0.25$\nד. אף תשובה אינה נכונה.",
+     "box": [
+      100,
+      491,
+      805,
+      688
+     ],
+     "lines": 7,
+     "solution": "**תשובה: ד.**\n\n**פונקציית התמסורת.** התמרת Z של משוואת ההפרשים (מערכת סיבתית, תנאי התחלה אפס): $Y(z)=X(z)+\\frac14z^{-5}Y(z)$, ולכן\n$$H(z)=\\frac{1}{1-\\frac14z^{-5}}=\\frac{z^5}{z^5-\\frac14}.$$\n\n**אפסים:** המונה $z^5$ מתאפס רק ב-$z=0$, ולכן יש **אפס מסדר 5 בראשית** (כל חמשת האפסים בנקודה אחת), ולא על מעגל כלשהו.\n\n**קטבים:** $z^5=\\frac14\\Rightarrow p_k=\\left(\\frac14\\right)^{1/5}e^{j\\frac{2\\pi}{5}k}$, $k=0,\\dots,4$ – חמישה קטבים המפוזרים באחידות על מעגל ברדיוס $0.25^{1/5}\\approx0.758<1$ (המערכת הסיבתית יציבה).\n\n**מסקנה:** הטענות (א), (ב), (ג) מדברות על **אפסים** על מעגל – שגויות (ב נכונה אילו מדובר היה בקטבים). לכן (ד)."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "topics": [
+    "t2",
+    "t3",
+    "t5"
+   ],
+   "stem": "נתון אות כניסה $x(t)=\\mathrm{sinc}\\left(\\frac{t}{T}\\right)$ הנכנס למערכת הבאה:",
+   "figures": [
+    "דיאגרמת בלוקים משמאל לימין: $x(t)\\to$ A/D $\\to x_d[n]\\to H^f(\\theta)\\to y_d[n]\\to$ D/A $\\to y(t)$"
+   ],
+   "regions": [
+    {
+     "page": 3,
+     "view": [
+      910,
+      1287
+     ],
+     "box": [
+      100,
+      99,
+      805,
+      222
+     ]
+    }
+   ],
+   "subs": [
+    {
+     "label": "",
+     "text": "כאשר:\n• A/D – מערכת דגימה שבמוצאה האות $x_d[n]=x(nT)$, הדוגמת בקצב $\\omega_s=\\frac{2\\pi}{T}$.\n• $H^f(\\theta)$ – מסנן דיגיטלי בעל תגובת תדר: $H^f(\\theta)=e^{-j\\theta}$.\n• D/A – מערכת שיחזור $y(t)=\\sum_{n=-\\infty}^{\\infty}y_d[n]\\,\\mathrm{sinc}\\left(\\frac{t-nT}{T}\\right)$.\nאיזו מהטענות נכונות?\nא. $y(t)=5\\sin(2\\omega_0t)$\nב. $y(t)=2\\cos(\\omega_0t)$\nג. $y(t)=\\mathrm{sinc}\\left(\\frac{t-T}{T}\\right)$\nד. אף תשובה אינה נכונה.",
+     "box": [
+      100,
+      229,
+      805,
+      449
+     ],
+     "lines": 9,
+     "solution": "**תשובה: ג.**\n\n**מוסכמות:** $\\mathrm{sinc}(u)=\\frac{\\sin\\pi u}{\\pi u}$, ולכן $\\mathrm{sinc}(m)=\\delta[m]$ לכל מספר שלם $m$.\n\n**שלב 1 – דגימה.** $x_d[n]=x(nT)=\\mathrm{sinc}\\left(\\frac{nT}{T}\\right)=\\mathrm{sinc}(n)=\\delta[n]$.\n\n**שלב 2 – המסנן הדיגיטלי.** $H^f(\\theta)=e^{-j\\theta}$ היא השהיה של דגימה אחת: $h[n]=\\delta[n-1]$. לכן\n$$y_d[n]=x_d[n]*h[n]=\\delta[n]*\\delta[n-1]=\\delta[n-1].$$\n\n**שלב 3 – שחזור.**\n$$y(t)=\\sum_n\\delta[n-1]\\,\\mathrm{sinc}\\!\\left(\\frac{t-nT}{T}\\right)=\\mathrm{sinc}\\!\\left(\\frac{t-T}{T}\\right).$$\n\n**בדיקה:** האות $x(t)$ הוא סרט-צר ($X^F(\\omega)=T\\,\\Pi(\\omega/\\omega_s)$, רוחב-פס $\\omega_s/2$), כך שהדגימה ב-$T$ עומדת בתנאי נייקוויסט והשחזור האידאלי מדויק; ההשהיה של דגימה אחת בתחום הבדיד היא השהיה של $T$ בתחום הרציף – $x(t-T)$. אפשרויות (א) ו-(ב) מכילות $\\omega_0$ שאינו מופיע בבעיה ולא ניתן לקבלן מאות בעל תדר משתנה."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "topics": [
+    "t12",
+    "t11"
+   ],
+   "stem": "",
+   "figures": [],
+   "regions": [
+    {
+     "page": 3,
+     "view": [
+      910,
+      1287
+     ],
+     "box": [
+      100,
+      522,
+      805,
+      546
+     ]
+    }
+   ],
+   "subs": [
+    {
+     "label": "",
+     "text": "איזה מהבאות היא פונקציית תמסורת של מערכת בעלת **פאזה לינארית**?\nא. $H^Z(z)=\\frac{4-z^{-1}}{1-4z^{-1}}$\nב. $H^Z(z)=\\frac{\\frac13-z^{-1}}{1-\\frac13z^{-1}}$\nג. $H^Z(z)=\\left(1-z^{-1}\\right)^2$\nד. אף תשובה לא נכונה.",
+     "box": [
+      100,
+      549,
+      805,
+      726
+     ],
+     "lines": 5,
+     "solution": "**תשובה: ג.**\n\n**ג.** $H^Z(z)=(1-z^{-1})^2=1-2z^{-1}+z^{-2}$, כלומר\n$$h[n]=\\begin{cases}1,&n=0,2\\\\-2,&n=1\\\\0,&\\text{אחרת}\\end{cases}$$\nמסנן FIR סימטרי ($h[n]=h[2-n]$) ולכן בעל פאזה לינארית. במפורש: $H^f(\\theta)=(1-e^{-j\\theta})^2=e^{-j\\theta}\\left(2j\\sin\\frac\\theta2\\right)^2=-4\\sin^2\\!\\left(\\tfrac\\theta2\\right)e^{-j\\theta}$: גורם ממשי כפול $e^{-j\\theta}$.\n\n**א ו-ב.** אלה מסנני כל-מעבר (all-pass) מסדר ראשון, $\\frac{a-z^{-1}}{1-az^{-1}}$ עם $a=4$ ו-$a=\\frac13$: $|H|=\\text{const}$, אבל הפאזה אינה לינארית (היא תלויה בתדר באופן לא-לינארי). בנוסף, מסנן IIR סיבתי ויציב אינו יכול להיות בעל פאזה לינארית מדויקת (תגובה להלם סימטרית אינה סיבתית אלא אם היא סופית)."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "points": 40,
+   "topics": [
+    "t2",
+    "t3",
+    "t4"
+   ],
+   "stem": "דגימה ושיחזור. נתון האות $x(t)=Re^{j\\omega_0t}$ כאשר $\\omega_0$ ו-$R>0$ קבועים ממשיים. האות נדגם ע\"י רכבת הלמים ומתקבל האות $x_p(t)=x(t)\\cdot p_T(t)$ עבור מרווח דגימה $T>0$. נתונה מערכת שיחזור אידאלית $h(t)=\\mathrm{sinc}\\left(\\frac tT\\right)$ ובמוצאה האות $y(t)=x_p(t)*h(t)$.",
+   "figures": [],
+   "regions": [
+    {
+     "page": 4,
+     "view": [
+      910,
+      1287
+     ],
+     "box": [
+      100,
+      232,
+      805,
+      376
+     ]
+    }
+   ],
+   "subs": [
+    {
+     "label": "א",
+     "points": 10,
+     "text": "מצאו ביטוי לאותות $X_p^F(\\omega)$ ו-$Y(\\omega)$ ושרטטו אותם במרחב התדר.\nרישמו ביטוי מפורש לאות המשוחזר $y(t)$ עבור המקרים הבאים:\ni) $0<\\omega_0<\\frac\\pi T$\nii) $\\frac\\pi T<\\omega_0<\\frac{2\\pi}T$\niii) $\\frac{2\\pi}T<\\omega_0<\\frac{3\\pi}T$\nציינו באיזה מהמקרים מתקיים ש-$y(t)=x(t)$ ותנו הסבר לתופעה.",
+     "box": [
+      100,
+      380,
+      805,
+      550
+     ],
+     "lines": 6,
+     "solution": "**מוסכמות:** $\\mathrm{sinc}(u)=\\frac{\\sin\\pi u}{\\pi u}$; $\\Pi(t)=1$ עבור $|t|<\\frac12$ ואפס אחרת; $\\Lambda(t)=\\max(1-|t|,0)$; $X^F(\\omega)=\\int x(t)e^{-j\\omega t}dt$, ולכן $e^{j\\omega_0t}\\leftrightarrow2\\pi\\delta(\\omega-\\omega_0)$; $\\omega_s=\\frac{2\\pi}{T}$ (rad/s).\n\n**התמרת האות.** $X^F(\\omega)=2\\pi R\\,\\delta(\\omega-\\omega_0)$.\n\n**האות הדגום.** $x_p(t)=x(t)p_T(t)$ ולכן (כפל ברכבת הלמים = קונבולוציה בתדר)\n$$X_p^F(\\omega)=\\frac1T\\sum_{n=-\\infty}^{\\infty}X^F(\\omega-n\\omega_s)=\\frac{2\\pi R}{T}\\sum_n\\delta(\\omega-\\omega_0-n\\omega_s)=R\\,\\omega_s\\sum_n\\delta(\\omega-\\omega_0-n\\omega_s).$$\n*שרטוט:* ציר $\\omega$ עם הלמים (משקל $R\\omega_s$) בנקודות $\\omega_0+n\\omega_s$, $n\\in\\mathbb Z$ – העתק של ההלם המקורי כל $\\omega_s$ (..., $\\omega_0-\\omega_s$, $\\omega_0$, $\\omega_0+\\omega_s$, ...).\n\n**מערכת השחזור.** $h(t)=\\mathrm{sinc}(t/T)\\;\\leftrightarrow\\;H^F(\\omega)=T\\,\\Pi\\!\\left(\\frac{\\omega}{\\omega_s}\\right)$ – מסנן מעביר-נמוכים אידאלי בעל הגבר $T$ ותחום מעבר $|\\omega|<\\frac{\\omega_s}{2}=\\frac\\pi T$. לכן\n$$Y^F(\\omega)=X_p^F(\\omega)H^F(\\omega)=2\\pi R\\sum_n\\delta(\\omega-\\omega_0-n\\omega_s)\\,\\Pi\\!\\left(\\frac{\\omega}{\\omega_s}\\right).$$\n*שרטוט:* אותו עץ הלמים, מוכפל בחלון $[-\\frac{\\omega_s}{2},\\frac{\\omega_s}{2}]$ – נשאר **הלם יחיד** (משקל $2\\pi R$) באותו $n$ שעבורו $\\omega_0+n\\omega_s\\in(-\\frac{\\omega_s}2,\\frac{\\omega_s}2)$, כלומר $n=-\\mathrm{round}(\\omega_0/\\omega_s)$. אות המוצא הוא אקספוננט מרוכב בתדר $\\omega_0+n\\omega_s$ ובמשרעת $R$:\n$$y(t)=R\\,e^{j(\\omega_0+n\\omega_s)t}.$$\n\n**המקרים** ($\\omega_s=\\frac{2\\pi}T$, כלומר $\\frac\\pi T=\\frac{\\omega_s}2$, $\\frac{2\\pi}T=\\omega_s$, $\\frac{3\\pi}T=1.5\\,\\omega_s$):\n\n- **(i)** $0<\\omega_0<\\frac\\pi T$: ההלם $n=0$ נמצא בתחום המעבר: $Y^F=2\\pi R\\delta(\\omega-\\omega_0)$, $\\;y(t)=Re^{j\\omega_0t}$.\n- **(ii)** $\\frac\\pi T<\\omega_0<\\frac{2\\pi}T$: $\\omega_0$ מחוץ לתחום, ההלם $n=-1$ ב-$\\omega_0-\\omega_s\\in(-\\frac{\\omega_s}2,0)$ נמצא בתוכו: $\\;y(t)=Re^{j(\\omega_0-\\frac{2\\pi}T)t}$.\n- **(iii)** $\\frac{2\\pi}T<\\omega_0<\\frac{3\\pi}T$: שוב $n=-1$, כעת $\\omega_0-\\omega_s\\in(0,\\frac{\\omega_s}2)$: $\\;y(t)=Re^{j(\\omega_0-\\frac{2\\pi}T)t}$.\n\n**מתי $y(t)=x(t)$:** רק במקרה **(i)**. ההסבר: האות $x(t)$ הוא רכיב תדר יחיד בתדר $\\omega_0$, ולכן רוחב-הפס שלו הוא $\\omega_0$. לפי משפט נייקוויסט נדרש $\\omega_s>2\\omega_0$, כלומר $\\omega_0<\\frac\\pi T$ – זה בדיוק מקרה (i). ב-(ii) ו-(iii) מתרחש **aliasing**: העתק ההלם ב-$\\omega_0-\\omega_s$ נכנס לתחום המעבר במקום המקורי, ו-$\\omega_0$ \"מתקפל\" לתדר נמוך יותר. בתחום הזמן: $e^{j\\omega_0nT}=e^{j(\\omega_0-\\omega_s)nT}$ – מדגימות בלבד אי אפשר להבחין בין שני התדרים."
+    },
+    {
+     "label": "ב",
+     "points": 10,
+     "text": "מכאן ואילך, נתון $\\omega_0$ המקיים את המקרה שציינתם בסעיף הקודם.\nנתונים שני שיחזורים לא-אידאליים:\n$$y_{\\mathrm{ZOH}}(t)=\\sum_{n=-\\infty}^{\\infty}x(nT)\\,\\Pi\\!\\left(\\frac{t-\\frac T2-nT}{T}\\right)$$\n$$y_{\\mathrm{FOH}}(t)=\\sum_{n=-\\infty}^{\\infty}x(nT)\\,\\Lambda\\!\\left(\\frac{t-nT}{T}\\right)$$\n1. מצאו ביטוי ל-$y_{\\mathrm{FOH}}(t)$ ו-$y_{\\mathrm{ZOH}}(t)$ כתלות ב-$x_p(t)$.\n2. שרטטו במישור הזמן את החלק הממשי של האותות $x(t)$, $y_{\\mathrm{ZOH}}(t)$ ו-$y_{\\mathrm{FOH}}(t)$.\n3. מצאו ביטוי ל-$Y_{\\mathrm{FOH}}^F(\\omega)$ ו-$Y_{\\mathrm{ZOH}}^F(\\omega)$ כתלות ב-$X_p^F(\\omega)$ ושרטטו אותם במרחב התדר.\n4. פתחו מערכת שיחזור לאות המקורי $x(t)$ מתוך $y_{\\mathrm{ZOH}}(t)$. האם זו מערכת LTI?",
+     "box": [
+      100,
+      558,
+      805,
+      862
+     ],
+     "lines": 8,
+     "solution": "**מוסכמות:** $\\mathrm{sinc}(u)=\\frac{\\sin\\pi u}{\\pi u}$; $\\Pi(t)=1$ עבור $|t|<\\frac12$ ואפס אחרת; $\\Lambda(t)=\\max(1-|t|,0)$; $X^F(\\omega)=\\int x(t)e^{-j\\omega t}dt$, ולכן $e^{j\\omega_0t}\\leftrightarrow2\\pi\\delta(\\omega-\\omega_0)$; $\\omega_s=\\frac{2\\pi}{T}$ (rad/s).\nבסעיף זה $0<\\omega_0<\\frac\\pi T$ (מקרה i), כלומר $u\\triangleq\\frac{\\omega_0}{\\omega_s}\\in(0,\\frac12)$.\n\n**1. קשר ל-$x_p(t)$.** $x_p(t)=\\sum_nx(nT)\\delta(t-nT)$, ולכן קונבולוציה עם הלם ממוקם בנקודה מזיזה את הגרעין:\n$$y_{\\mathrm{ZOH}}(t)=x_p(t)*\\Pi\\!\\left(\\frac{t-\\frac T2}{T}\\right),\\qquad y_{\\mathrm{FOH}}(t)=x_p(t)*\\Lambda\\!\\left(\\frac tT\\right).$$\n(הצבה: $\\delta(t-nT)*\\Pi\\left(\\frac{t-T/2}{T}\\right)=\\Pi\\left(\\frac{t-T/2-nT}{T}\\right)$, כנדרש בהגדרה.)\n\n**2. שרטוט הזמן.** החלק הממשי של $x(t)$ הוא $R\\cos(\\omega_0t)$ והדגימות הן $R\\cos(n\\omega_0T)$.\n- $y_{\\mathrm{ZOH}}$: **מדרגות**; על כל קטע $[nT,(n+1)T)$ הערך קבוע ושווה לדגימה $x(nT)$ (הקצה השמאלי). לכן המדרגות \"בפיגור\" של בערך $\\frac T2$ אחרי $x(t)$, ויש קפיצות בנקודות הדגימה.\n- $y_{\\mathrm{FOH}}$: **קו שבור** המחבר בקווים ישרים את הדגימות העוקבות; הוא עובר בדיוק דרך הערכים $x(nT)$ ואין בו השהיה. קרוב ל-$x(t)$ הרבה יותר מה-ZOH.\n\n**3. תחום התדר.** התמרת הגרעינים: $\\Pi\\left(\\frac{t-T/2}{T}\\right)\\leftrightarrow T\\,\\mathrm{sinc}\\left(\\frac\\omega{\\omega_s}\\right)e^{-j\\omega T/2}$ ו-$\\Lambda\\left(\\frac tT\\right)\\leftrightarrow T\\,\\mathrm{sinc}^2\\left(\\frac\\omega{\\omega_s}\\right)$. לכן\n$$Y_{\\mathrm{ZOH}}^F(\\omega)=X_p^F(\\omega)\\,T\\,e^{-j\\omega\\frac T2}\\,\\mathrm{sinc}\\!\\left(\\frac\\omega{\\omega_s}\\right),\\qquad Y_{\\mathrm{FOH}}^F(\\omega)=X_p^F(\\omega)\\,T\\,\\mathrm{sinc}^2\\!\\left(\\frac\\omega{\\omega_s}\\right).$$\nעם $X_p^F(\\omega)=R\\omega_s\\sum_n\\delta(\\omega-\\omega_0-n\\omega_s)$ ו-$T\\omega_s=2\\pi$:\n$$Y_{\\mathrm{ZOH}}^F=2\\pi R\\sum_n e^{-j(\\omega_0+n\\omega_s)\\frac T2}\\,\\mathrm{sinc}\\!\\left(\\tfrac{\\omega_0}{\\omega_s}+n\\right)\\delta(\\omega-\\omega_0-n\\omega_s),$$\n$$Y_{\\mathrm{FOH}}^F=2\\pi R\\sum_n\\mathrm{sinc}^2\\!\\left(\\tfrac{\\omega_0}{\\omega_s}+n\\right)\\delta(\\omega-\\omega_0-n\\omega_s).$$\n*שרטוט:* אותם מיקומי הלמים $\\omega_0+n\\omega_s$, כשגובה כל הלם נקבע על ידי המעטפת $\\mathrm{sinc}(\\omega/\\omega_s)$ ב-ZOH (בשערוך מוחלט) ו-$\\mathrm{sinc}^2(\\omega/\\omega_s)$ ב-FOH. ההלם המרכזי ($n=0$) מוחלש לגובה $\\mathrm{sinc}(u)$ או $\\mathrm{sinc}^2(u)$ (קטן מ-1), וההעתקים ב-$n\\neq0$ נשארים בעוצמה לא אפסית אך קטנה (ב-FOH קטנה בהרבה, כי המעטפת מרובעת). חלוקה זו מראה גם שהשחזורים הלא-אידאליים מכניסים עיוות משרעת והעתקי תדרים גבוהים.\n\n**4. שחזור $x(t)$ מתוך $y_{\\mathrm{ZOH}}(t)$.** מתנאי נייקוויסט (מקרה i) $X^F(\\omega)=T\\,X_p^F(\\omega)\\,\\Pi\\left(\\frac\\omega{\\omega_s}\\right)$. מציבים $X_p^F=\\frac{Y_{\\mathrm{ZOH}}^F}{T\\,e^{-j\\omega T/2}\\mathrm{sinc}(\\omega/\\omega_s)}$ בתחום $|\\omega|<\\frac{\\omega_s}2$ (שם $\\mathrm{sinc}(\\omega/\\omega_s)\\ge\\mathrm{sinc}(\\frac12)=\\frac2\\pi>0$, לכן ההיפוך מוגדר):\n$$H^F(\\omega)=\\frac{X^F(\\omega)}{Y^F_{\\mathrm{ZOH}}(\\omega)}=\\frac{\\Pi\\!\\left(\\frac\\omega{\\omega_s}\\right)}{\\mathrm{sinc}\\!\\left(\\frac\\omega{\\omega_s}\\right)}\\,e^{j\\omega\\frac T2}.$$\nזהו מסנן שמבטל את ה-$\\mathrm{sinc}$ של ה-ZOH ואת ההשהיה $\\frac T2$ ובמקביל חותך את ההעתקים (LPF אידאלי).\n\n**האם LTI?** כן – המערכת מוגדרת על ידי כפל בתדר בפונקציית תמסורת, כלומר קונבולוציה עם $h(t)$ קבועה. (היא איננה סיבתית: $e^{j\\omega T/2}$ הוא הקדמה והחלון אידאלי; במימוש מעשי מקרבים אותה.)\n\n**בדיקה:** על $y_{\\mathrm{ZOH}}$ של הקלט $Re^{j\\omega_0t}$ ההלם ב-$\\omega_0$ מוכפל ב-$e^{-j\\omega_0T/2}\\mathrm{sinc}(u)$ ולאחר המסנן חוזר ל-$2\\pi R\\delta(\\omega-\\omega_0)$, כלומר $x(t)$ מדויק."
+    },
+    {
+     "label": "ג",
+     "points": 10,
+     "text": "נגדיר את השגיאה הריבועית:\n$$E\\{y(t)\\}=\\int_0^{2\\pi/\\omega_0}|y(t)-x(t)|^2\\,dt$$\nמצאו ביטוי פשוט ככל הניתן ל-$E\\{y_{\\mathrm{FOH}}(t)\\}$ ו-$E\\{y_{\\mathrm{ZOH}}(t)\\}$.",
+     "box": [
+      100,
+      868,
+      805,
+      999
+     ],
+     "lines": 3,
+     "solution": "**מוסכמות:** $\\mathrm{sinc}(u)=\\frac{\\sin\\pi u}{\\pi u}$; $\\Pi(t)=1$ עבור $|t|<\\frac12$ ואפס אחרת; $\\Lambda(t)=\\max(1-|t|,0)$; $X^F(\\omega)=\\int x(t)e^{-j\\omega t}dt$, ולכן $e^{j\\omega_0t}\\leftrightarrow2\\pi\\delta(\\omega-\\omega_0)$; $\\omega_s=\\frac{2\\pi}{T}$ (rad/s).\nבסעיף זה $\\omega_0<\\frac\\pi T$ (מקרה i). נסמן $T_0=\\frac{2\\pi}{\\omega_0}$, $\\theta=\\omega_0T\\in(0,\\pi)$, $M=\\left\\lfloor\\frac{T_0}{T}\\right\\rfloor=\\left\\lfloor\\frac{2\\pi}{\\theta}\\right\\rfloor\\ge2$, $r=\\frac{T_0}{T}-M\\in[0,1)$. הדגימות הן $x(nT)=Re^{jn\\theta}$. נחשב את האינטגרל ישירות בתחום הזמן (כל אחת מ-$M$ קטעי הדגימה השלמים בתוך $[0,T_0]$, ועוד קטע חלקי באורך $rT$), ונסתמך על\n$$E=\\int_0^{T_0}|y|^2dt+\\int_0^{T_0}|x|^2dt-2\\,\\mathrm{Re}\\int_0^{T_0}y\\,x^*dt,\\qquad |x|^2=R^2.$$\n\n**ZOH.** $y_{\\mathrm{ZOH}}=x(nT)$ על $[nT,(n+1)T)$ ולכן $|y_{\\mathrm{ZOH}}|=R$ ו-$\\int|y|^2=\\int|x|^2=R^2T_0$. האינטגרל המעורב על קטע שלם:\n$$\\int_{nT}^{(n+1)T}x(nT)x^*(t)\\,dt=R^2\\,\\frac{1-e^{-j\\theta}}{j\\omega_0}$$\n(לא תלוי ב-$n$), ועל הקטע החלקי $[MT,T_0]$, בעזרת $e^{-j\\omega_0T_0}=1$: $R^2\\frac{1-e^{jM\\theta}}{j\\omega_0}$. הממשי של הסכום: $\\mathrm{Re}\\frac{z}{j}=\\mathrm{Im}\\,z$, ולכן\n$$\\mathrm{Re}\\int y\\,x^*dt=\\frac{R^2}{\\omega_0}\\left(M\\sin\\theta-\\sin M\\theta\\right).$$\n$$\\boxed{E\\{y_{\\mathrm{ZOH}}\\}=\\frac{2R^2}{\\omega_0}\\Big(2\\pi-M\\sin\\theta+\\sin M\\theta\\Big)},\\quad\\theta=\\omega_0T,\\;M=\\Big\\lfloor\\tfrac{2\\pi}{\\omega_0T}\\Big\\rfloor.$$\n\n**FOH.** על הקטע $[nT,(n+1)T]$ עם $s=\\frac{t-nT}T\\in[0,1]$: $y=Re^{jn\\theta}\\left[(1-s)+se^{j\\theta}\\right]$.\n- $|y|^2=R^2\\left[1-2s(1-s)(1-\\cos\\theta)\\right]$.\n- $y\\,x^*=R^2e^{-j\\theta s}\\left[(1-s)+se^{j\\theta}\\right]$ (ללא תלות ב-$n$), עם ממשי $R^2\\left[(1-s)\\cos\\theta s+s\\cos\\theta(1-s)\\right]$.\n\nאינטגרציה על $s\\in[0,1]$ (קטע שלם) נותנת $\\int|y|^2=R^2T\\frac{2+\\cos\\theta}3$ ו-$\\mathrm{Re}\\int yx^*=2R^2T\\frac{1-\\cos\\theta}{\\theta^2}$; לכן שגיאת קטע שלם\n$$e_{\\mathrm{full}}=R^2T\\left[\\tfrac{5+\\cos\\theta}{3}-\\tfrac{4(1-\\cos\\theta)}{\\theta^2}\\right].$$\nעל הקטע החלקי ($s\\in[0,r]$):\n$$e_{\\mathrm{part}}(r)=R^2T\\Big[2r-(1-\\cos\\theta)\\big(r^2-\\tfrac23r^3\\big)-2K(r)\\Big],$$\n$$K(r)=\\tfrac{(1-r)\\sin\\theta r}{\\theta}+\\tfrac{1-\\cos\\theta r}{\\theta^2}-\\tfrac{r\\sin\\theta(1-r)}{\\theta}+\\tfrac{\\cos\\theta(1-r)-\\cos\\theta}{\\theta^2}.$$\n$$\\boxed{E\\{y_{\\mathrm{FOH}}\\}=M\\,e_{\\mathrm{full}}+e_{\\mathrm{part}}(r)}$$\n(כאשר $\\frac{T_0}T=\\frac{2\\pi}\\theta$ הוא מספר שלם, $r=0$ ו-$E=M\\,e_{\\mathrm{full}}$.)\n\n**בדיקות.** (1) עבור $\\theta\\to0$: $E_{\\mathrm{ZOH}}\\approx\\frac{2R^2}{\\omega_0}\\cdot\\frac{\\pi\\theta^2}3$, כלומר גודל $\\theta^2$; ב-FOH הגודל קטן יותר ($\\theta^4$), בהתאם לקירוב קו ישר מול מדרגה. (2) $\\theta=\\pi$: $M=2$, $E_{\\mathrm{ZOH}}=\\frac{4\\pi R^2}{\\omega_0}=2R^2T_0$. (3) חישבתי מספרית את האינטגרלים (אינטגרציה מספרית של $|y-x|^2$) עבור כמה ערכי $(\\omega_0,T)$ והתקבלה התאמה לכל הספרות.\n\n**דרך שנייה (תחום התדר, כרמז בסעיף).** $y_{T_0}(t)=y(t)\\Pi\\left(\\frac{t-T_0/2}{T_0}\\right)$ הוא מחזור יחיד; מקדמי הפורייה $y_k=\\frac1{T_0}Y^F_{T_0}(k\\omega_0)$ ושוויון פרסבל $E=T_0\\sum_k|y_k-x_k|^2$ (עם $x_k=R\\delta_{k,1}$) נותנים סכום אינסופי על $n$ ו-$k$ של איברי $\\mathrm{sinc}$; הצורה הסגורה למעלה פשוטה ממנו."
+    },
+    {
+     "label": "ד",
+     "points": 10,
+     "text": "נתון האות $z(t)=R_1e^{j\\omega_1t}+R_2e^{j\\omega_2t}$, כאשר $\\omega_1,\\omega_2$ הם קבועים **ידועים**, $\\omega_1\\neq\\omega_2$, ו-$R_1,R_2$ קבועים **שאינם ידועים**.\nהאות נדגם בדגימה לא-אחידה ב-$N$ נקודות זמן $\\{z(t_1),\\dots,z(t_N)\\}$.\nמהו ה-$N$ המינימלי המאפשר שיחזור מדוייק של האות $z(t)$ מתוך הדגימות? עבור $N$ שציינתם תארו את אופן השיחזור של $z(t)$ ומצאו תנאי על $t_1,\\dots,t_N$ כך שמתאפשר שיחזור זה.",
+     "box": [
+      100,
+      1006,
+      805,
+      1161
+     ],
+     "lines": 5,
+     "solution": "**מוסכמות:** $R_1,R_2$ הם מספרים (מרוכבים) לא ידועים, $\\omega_1\\neq\\omega_2$ ידועים.\n\n**מספר הדגימות.** יש שני נעלמים ($R_1,R_2$), ולכן דגימה אחת ($N=1$, משוואה אחת בשני נעלמים) אינה מספיקה: יש אינסוף זוגות $(R_1,R_2)$ המתאימים לה. נדרשות שתי משוואות בלתי תלויות: $\\boxed{N_{\\min}=2}$.\n\n**בניית המערכת.** משתי דגימות ב-$t_1,t_2$:\n$$\\begin{bmatrix}z(t_1)\\\\z(t_2)\\end{bmatrix}=\\underbrace{\\begin{bmatrix}e^{j\\omega_1t_1}&e^{j\\omega_2t_1}\\\\e^{j\\omega_1t_2}&e^{j\\omega_2t_2}\\end{bmatrix}}_{\\mathbf A}\\begin{bmatrix}R_1\\\\R_2\\end{bmatrix}.$$\n\n**תנאי השחזור.** אפשר לשחזר $R_1,R_2$ (ומכאן את $z(t)$ לכל $t$) אם ורק אם $\\mathbf A$ הפיכה, כלומר $\\det\\mathbf A\\neq0$. לפי נוסחה (3) בדף הנוסחאות:\n$$\\Delta=\\det\\mathbf A=e^{j\\omega_1t_1+j\\omega_2t_2}-e^{j\\omega_2t_1+j\\omega_1t_2}.$$\n$$\\Delta\\neq0\\iff e^{j(\\omega_1-\\omega_2)(t_1-t_2)}\\neq1\\iff(\\omega_1-\\omega_2)(t_1-t_2)\\neq2\\pi k\\;\\;\\forall k\\in\\mathbb Z.$$\n$$\\boxed{t_1-t_2\\neq\\frac{2\\pi k}{\\omega_1-\\omega_2},\\qquad\\forall k\\in\\mathbb Z}$$\n(בפרט $t_1\\neq t_2$, המקרה $k=0$.) אז לפי נוסחה (4) ההפוכה היא $\\mathbf A^{-1}=\\frac1\\Delta\\begin{bmatrix}e^{j\\omega_2t_2}&-e^{j\\omega_2t_1}\\\\-e^{j\\omega_1t_2}&e^{j\\omega_1t_1}\\end{bmatrix}$ והשחזור: $\\begin{bmatrix}\\hat R_1\\\\\\hat R_2\\end{bmatrix}=\\mathbf A^{-1}\\begin{bmatrix}z(t_1)\\\\z(t_2)\\end{bmatrix}$.\n\n**פרשנות:** ההפרש $t_1-t_2$ אסור לשווה לכפולה שלמה של המחזור $\\frac{2\\pi}{\\omega_1-\\omega_2}$ של האות $e^{j(\\omega_1-\\omega_2)t}$; אחרת שתי הדגימות רואות את שני המרכיבים \"באותו יחס\" ואין אפשרות להפריד ביניהם.\n\n**בדיקה:** $\\omega_1=0,\\omega_2=\\pi$, $t_1=0$: הדגימות $t_2=2$ אסורות (כי $2=\\frac{2\\pi k}{\\pi}$ ב-$k=1$) – ואכן $z(0)=R_1+R_2$, $z(2)=R_1+R_2$ – אותה משוואה.",
+     "review": "סדר המשפטים בשורה השנייה ('כאשר ω1,ω2 ... ω1≠ω2 ...') נקרא מהסריקה בעברית-מתמטית מעורבת; נוסח לפי הקריאה הסבירה."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "points": 35,
+   "topics": [
+    "t6",
+    "t7"
+   ],
+   "stem": "ריפוד באפסים. נתון אות $\\{x[n]\\}_{n=0}^{N-1}$ באורך $N$. מגדירים $\\{x_a[n]\\}_{n=0}^{2N-1}$ ריפוד באפסים שלו באורך $2N$:\n$$x_a[n]=\\begin{cases}x\\left[\\frac n2\\right],&\\text{זוגי } n\\\\0,&\\text{אי-זוגי } n\\end{cases}$$\nבנוסף, מגדירים:\n$$y[n]=x\\big[((-n-1))_N\\big],\\qquad n=0,\\dots,N-1$$\nוריפוד באפסים $\\{y_a[n]\\}_{n=0}^{2N-1}$ באורך $2N$:\n$$y_a[n]=\\begin{cases}0,&\\text{זוגי } n\\\\y\\left[\\frac{n-1}2\\right],&\\text{אי-זוגי } n\\end{cases}$$\nנסמן ב-$X^d[k]$ ו-$Y^d[k]$ את התמרות DFT באורך $N$ של $x[n]$ ו-$y[n]$ בהתאמה, וב-$X_a^d[k]$ ו-$Y_a^d[k]$ את התמרות DFT באורך $2N$ של $x_a[n]$ ו-$y_a[n]$ בהתאמה.",
+   "figures": [],
+   "regions": [
+    {
+     "page": 5,
+     "view": [
+      910,
+      1287
+     ],
+     "box": [
+      100,
+      100,
+      805,
+      480
+     ]
+    }
+   ],
+   "subs": [
+    {
+     "label": "א",
+     "points": 9,
+     "text": "פתחו ביטוי ל-$X^d[k]$ כתלות ב-$X_a^d[k]$.",
+     "box": [
+      100,
+      497,
+      805,
+      511
+     ],
+     "lines": 1,
+     "solution": "**מוסכמות:** $W_N=e^{-j2\\pi/N}$, $W_{2N}=e^{-j\\pi/N}$; $X^d[k]=\\sum_{n=0}^{N-1}x[n]W_N^{nk}$ (DFT באורך $N$), $X_a^d[k]=\\sum_{n=0}^{2N-1}x_a[n]W_{2N}^{nk}$ (DFT באורך $2N$); $((\\cdot))_N$ הוא מודולו $N$.\n\nמפצלים את הסכום לאינדקסים זוגיים ($n=2m$) ואי-זוגיים ($n=2m+1$), ו-$x_a[2m]=x[m]$, $x_a[2m+1]=0$:\n$$X_a^d[k]=\\sum_{m=0}^{N-1}x[m]\\,W_{2N}^{2mk}+\\sum_{m=0}^{N-1}0\\cdot W_{2N}^{(2m+1)k}=\\sum_{m=0}^{N-1}x[m]\\,W_N^{mk},$$\nכי $W_{2N}^2=W_N$. הביטוי האחרון הוא $X^d$ המחושב ב-$k$, ו-$W_N^{mk}$ מחזורי ב-$k$ עם מחזור $N$:\n$$X_a^d[k]=X^d\\big[((k))_N\\big],\\qquad k=0,\\dots,2N-1.$$\nכלומר ה-DFT של האות המרופד הוא $X^d$ מוחזר פעמיים (שני מחזורים). ההיפוך המבוקש, לפי הנתון בשאלה ($X^d$ כתלות ב-$X_a^d$):\n$$\\boxed{X^d[k]=X_a^d[k],\\qquad k=0,\\dots,N-1.}$$\n\n**בדיקה:** $k=0$: $X_a^d[0]=\\sum x_a[n]=\\sum x[n]=X^d[0]$."
+    },
+    {
+     "label": "ב",
+     "points": 9,
+     "text": "פתחו ביטוי ל-$X^d[k]$ כתלות ב-$Y^d[k]$.",
+     "box": [
+      100,
+      513,
+      805,
+      536
+     ],
+     "lines": 1,
+     "solution": "**מוסכמות:** $W_N=e^{-j2\\pi/N}$, $W_{2N}=e^{-j\\pi/N}$; $X^d[k]=\\sum_{n=0}^{N-1}x[n]W_N^{nk}$ (DFT באורך $N$), $X_a^d[k]=\\sum_{n=0}^{2N-1}x_a[n]W_{2N}^{nk}$ (DFT באורך $2N$); $((\\cdot))_N$ הוא מודולו $N$.\n\n$y[n]=x[((-n-1))_N]$ הוא היפוך והזזה מעגליים. נבטא את $Y^d$ ב-$X^d$:\n$$Y^d[k]=\\sum_{n=0}^{N-1}x\\big[((-n-1))_N\\big]W_N^{nk}.$$\nנציב $m=((-n-1))_N$; כש-$n$ עובר על $0,\\dots,N-1$ גם $m$ עובר על $0,\\dots,N-1$ (תמורה), ו-$n=((-m-1))_N$, כך ש-$W_N^{nk}=W_N^{(-m-1)k}$ ($W_N$ מחזורי ב-$N$):\n$$Y^d[k]=\\sum_{m=0}^{N-1}x[m]W_N^{-mk-k}=W_N^{-k}\\sum_{m=0}^{N-1}x[m]W_N^{-mk}=W_N^{-k}\\,X^d\\big[((-k))_N\\big]=e^{j\\frac{2\\pi}Nk}X^d\\big[((-k))_N\\big].$$\nכדי להביע את $X^d$ ב-$Y^d$ מציבים $((-k))_N$ במקום $k$: $Y^d[((-k))_N]=W_N^{k}X^d[k]$, ומכאן\n$$\\boxed{X^d[k]=W_N^{-k}\\,Y^d\\big[((-k))_N\\big]=e^{j\\frac{2\\pi}{N}k}\\,Y^d\\big[((-k))_N\\big],\\qquad k=0,\\dots,N-1.}$$\n(כלומר $x[n]=y[((-n-1))_N]$ והפעולה היא אינוולוציה: ההיפוך מחזיר את המקור, ולכן אותה נוסחה בשני הכיוונים.)\n\n**בדיקה:** $k=0$: $Y^d[0]=X^d[0]$ (סכום האיברים לא משתנה בתמורה).  נבדק גם מספרית עבור $N=7$."
+    },
+    {
+     "label": "ג",
+     "points": 9,
+     "text": "פתחו ביטוי ל-$Y^d[k]$ כתלות ב-$Y_a^d[k]$.",
+     "box": [
+      100,
+      538,
+      805,
+      562
+     ],
+     "lines": 1,
+     "solution": "**מוסכמות:** $W_N=e^{-j2\\pi/N}$, $W_{2N}=e^{-j\\pi/N}$; $X^d[k]=\\sum_{n=0}^{N-1}x[n]W_N^{nk}$ (DFT באורך $N$), $X_a^d[k]=\\sum_{n=0}^{2N-1}x_a[n]W_{2N}^{nk}$ (DFT באורך $2N$); $((\\cdot))_N$ הוא מודולו $N$.\n\n$y_a[2m]=0$, $y_a[2m+1]=y[m]$. מפצלים לזוגי ואי-זוגי:\n$$Y_a^d[k]=\\sum_{m=0}^{N-1}y[m]\\,W_{2N}^{(2m+1)k}=W_{2N}^{k}\\sum_{m=0}^{N-1}y[m]\\,W_N^{mk}=W_{2N}^{k}\\,Y^d\\big[((k))_N\\big],\\qquad k=0,\\dots,2N-1,$$\nכאשר $W_{2N}^k=e^{-j\\pi k/N}$ הוא הגורם של הזזה בדגימה אחת בתחום האות המרופד.\nההיפוך המבוקש ($Y^d$ כתלות ב-$Y_a^d$):\n$$\\boxed{Y^d[k]=W_{2N}^{-k}\\,Y_a^d[k]=e^{j\\frac{\\pi k}{N}}\\,Y_a^d[k],\\qquad k=0,\\dots,N-1.}$$\n\n**בדיקה:** $k=0$: $Y_a^d[0]=\\sum y_a[n]=\\sum y[n]=Y^d[0]$.  נבדק מספרית עבור $N=7$."
+    },
+    {
+     "label": "ד",
+     "points": 8,
+     "text": "כעת נתון האות:\n$$\\{z[n]\\}_{n=0}^{2N-1}=\\{x[0],x[N-1],x[1],x[N-2],\\dots,x[N-1],x[0]\\}$$\nבעל התמרת DFT המסומנת $Z^d[k]$.\nהיעזרו בסעיפים הקודמים ופתחו ביטוי ל-$Z^d[k]$ כתלות ב-$X^d[k]$.",
+     "box": [
+      100,
+      564,
+      805,
+      670
+     ],
+     "lines": 4,
+     "solution": "**מוסכמות:** $W_N=e^{-j2\\pi/N}$, $W_{2N}=e^{-j\\pi/N}$; $X^d[k]=\\sum_{n=0}^{N-1}x[n]W_N^{nk}$ (DFT באורך $N$), $X_a^d[k]=\\sum_{n=0}^{2N-1}x_a[n]W_{2N}^{nk}$ (DFT באורך $2N$); $((\\cdot))_N$ הוא מודולו $N$.\n\n**זיהוי האות.** האיברים הזוגיים של $z$: $z[2m]=x[m]$; האי-זוגיים: $z[2m+1]=x[N-1-m]=x[((-m-1))_N]=y[m]$ (למשל $z[1]=x[N-1]$, $z[2N-1]=x[0]$). לכן\n$$z[n]=x_a[n]+y_a[n].$$\n\n**שימוש בסעיפים הקודמים.** מליניאריות ה-DFT:\n$$Z^d[k]=X_a^d[k]+Y_a^d[k]=X^d\\big[((k))_N\\big]+W_{2N}^{k}\\,Y^d\\big[((k))_N\\big]\\quad(\\text{סעיפים א, ג}).$$\nמסעיף ב: $Y^d[\\kappa]=W_N^{-\\kappa}X^d[((-\\kappa))_N]$ עם $\\kappa=((k))_N$; $W_N^{-\\kappa}=W_N^{-k}$ ו-$X^d[((-\\kappa))_N]=X^d[((-k))_N]$. כאשר $W_{2N}^kW_N^{-k}=e^{-j\\pi k/N}e^{j2\\pi k/N}=e^{j\\pi k/N}$:\n$$\\boxed{Z^d[k]=X^d\\big[((k))_N\\big]+e^{j\\frac{\\pi k}{N}}\\,X^d\\big[((-k))_N\\big],\\qquad k=0,\\dots,2N-1.}$$\n\n**בדיקות.** $k=0$: $Z^d[0]=2X^d[0]$ (סכום $z$ כפול מסכום $x$ – נכון). $k=N$: $Z^d[N]=X^d[0]+e^{j\\pi}X^d[0]=0$ – נכון כי $Z^d[N]=\\sum z[n](-1)^n=\\sum x[m]-\\sum x[m]=0$. נבדק גם מספרית (FFT באורך $2N$) עבור $N=7$."
+    }
+   ]
+  }
+ ]
+}

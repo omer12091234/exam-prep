@@ -592,12 +592,84 @@
  ],
  "exams": [
   {
-   "title": "מועד ב׳ סמסטר ב׳ 2025 + פתרון",
+   "title": "מועד ב׳ סמסטר ב׳ 2025 (יקיר חדד) + פתרון",
    "year": "2025",
    "term": "מועד ב",
    "url": "https://drive.google.com/file/d/16t_5iBwooiXf3VrJL6vQrZWE7caUUF5A/view?usp=drivesdk",
    "has_solution": true,
-   "questions": []
+   "questions": [
+    {
+     "num": "1",
+     "description": "",
+     "topics": [
+      "t8"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "2",
+     "description": "",
+     "topics": [
+      "t7",
+      "t5"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "3",
+     "description": "",
+     "topics": [
+      "t12"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "4",
+     "description": "",
+     "topics": [
+      "t11"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "5",
+     "description": "",
+     "topics": [
+      "t2",
+      "t3",
+      "t5"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "6",
+     "description": "",
+     "topics": [
+      "t12",
+      "t11"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "7",
+     "description": "",
+     "topics": [
+      "t2",
+      "t3",
+      "t4"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "8",
+     "description": "",
+     "topics": [
+      "t6",
+      "t7"
+     ],
+     "difficulty": 3
+    }
+   ]
   },
   {
    "title": "מועד א׳ סמסטר ב׳ 2025 + פתרון",
@@ -4639,64 +4711,36 @@
    "has_solution": true,
    "questions": [
     {
-     "num": "1א",
-     "description": "\\(x_1(t)\\) מחזורי בתדר בסיסי \\(\\omega_0\\) ו-\\(x_2(t)=\\cos(\\omega_1 t)\\). באילו תנאים (מלאים) \\(y=x_1+x_2\\) ניתן לתיאור מלא בטור פורייה? להוכיח.",
+     "num": "1",
+     "description": "",
      "topics": [
-      "t1"
-     ],
-     "difficulty": 2
-    },
-    {
-     "num": "1ב",
-     "description": "אות בדיד זוגי \\(x[n]\\): הסכום \\(\\sum_n x[n]r^{-n}e^{-j\\theta n}\\) מתבדר ב-\\((r_0,\\theta_0)\\). האם הוא מתבדר או מתכנס ב-\\((1/r_0,-\\theta_0)\\)? להוכיח.",
-     "topics": [
+      "t1",
+      "t2",
+      "t3",
+      "t5",
+      "t6",
       "t11"
-     ],
-     "difficulty": 2
-    },
-    {
-     "num": "1ג",
-     "description": "מערכת רציפה \\(y(t)=\\int\\int x(2\\tau)e^{-ja(\\tau-t/2)}d\\tau\\,da\\) עבור \\(x\\in L_2\\) רציף. האם המערכת בעלת זיכרון? קבועה בזמן? להוכיח.",
-     "topics": [
-      "t1"
      ],
      "difficulty": 3
     },
     {
-     "num": "1ד",
-     "description": "\\(x[n]\\) ממשי עם DTFT הנדגם ב-\\(N\\) נקודות, \\(X[k]=X(e^{j\\theta})|_{\\theta=2\\pi k/N}\\). באיזה תנאי ה-DFT ההפוך של \\(X[k]\\) נותן את \\(x[n]\\) בתחום \\(n=0..N-1\\)? להוכיח.",
-     "topics": [
-      "t7",
-      "t5"
-     ],
-     "difficulty": 2
-    },
-    {
-     "num": "1ה",
-     "description": "\\(x(t)=\\sum_{k=0}^{5}(\\tfrac12)^k\\sin(k\\pi t)\\) נדגם ברכבת הלמים \\(p(t)=\\sum_n\\delta(t-0.2n)\\). האם ניתן לשחזר את \\(x(t)\\)? אם לא – לחשב את השגיאה מול משחזר אידיאלי.",
-     "topics": [
-      "t2",
-      "t3"
-     ],
-     "difficulty": 2
-    },
-    {
      "num": "2",
-     "description": "חישוב מקדמי טור פורייה של אות מחזורי ע״י דגימה בזמנים \\(t=nT\\), DFT באורך \\(N\\) ו-\\(a_k=c\\cdot X[k]\\). (א) האם השיטה נכונה, באילו תנאים ומהו \\(c\\)? הוכחה; (ב) האם ניתן לפתח שיטה דומה לחישוב התמרת פורייה של אות לא מחזורי מוגבל בזמן?",
+     "description": "",
      "topics": [
-      "t10",
+      "t1",
+      "t2",
       "t6",
-      "t2"
+      "t7"
      ],
      "difficulty": 3
     },
     {
      "num": "3",
-     "description": "שרשרת: \\(x(t)=\\tfrac{\\omega_0}{\\pi}\\mathrm{sinc}(\\omega_0 t/\\pi)\\), העלאה בריבוע, כפל ב-\\(\\cos(\\omega_1 t)\\), מסנן \\(G=\\Pi(0.5\\omega/\\omega_1)\\), דגימה ברכבת הלמים במחזור \\(2\\pi/\\omega_1\\) ומסנן \\(H=\\Pi(\\omega/\\omega_1)\\), \\(\\omega_1=10\\omega_0\\). לפתח ולצייר את \\(R,V,Y(j\\omega)\\), לבטא את \\(y(t)\\) באמצעות \\(x(t)\\) ולמצוא את \\(\\omega_1\\) המינימלי.",
+     "description": "",
      "topics": [
       "t1",
       "t2",
-      "t4"
+      "t3"
      ],
      "difficulty": 3
     }
