@@ -77,6 +77,7 @@ const LECTURERS = [
   "פרנצוס",
   "טבריקיאן",
   "מתן גל",
+  "אליה נחמני",
 ];
 /** How a lecturer may appear in a title when the full name is not used. */
 const ALIASES: Record<string, string> = {

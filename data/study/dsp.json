@@ -624,12 +624,42 @@
    "questions": []
   },
   {
-   "title": "מועד א׳ סמסטר ב׳ 2026 + פתרון",
+   "title": "מועד א׳ סמסטר ב׳ 2026 (אליה נחמני) + פתרון",
    "year": "2026",
    "term": "מועד א",
    "url": "https://drive.google.com/file/d/1p0VCYijNxxW1l_liqNftzquajVX28WYS/view?usp=drivesdk",
    "has_solution": true,
-   "questions": []
+   "questions": [
+    {
+     "num": "1",
+     "description": "",
+     "topics": [
+      "t1",
+      "t2",
+      "t3",
+      "t4"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "2",
+     "description": "",
+     "topics": [
+      "t6",
+      "t7"
+     ],
+     "difficulty": 3
+    },
+    {
+     "num": "3",
+     "description": "",
+     "topics": [
+      "t5",
+      "t10"
+     ],
+     "difficulty": 3
+    }
+   ]
   },
   {
    "title": "מועד א׳ חורף 2026 (ביליק)",
