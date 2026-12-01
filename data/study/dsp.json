@@ -4869,66 +4869,40 @@
    "has_solution": true,
    "questions": [
     {
-     "num": "1א",
-     "description": "לחשב את התמרת פורייה של \\(f(t)=\\mathrm{sinc}^2(t)=(\\sin(\\pi t)/\\pi t)^2\\), עם פתרון מלא.",
+     "num": "1",
+     "description": "",
      "topics": [
       "t1"
      ],
-     "difficulty": 1
+     "difficulty": 3
     },
     {
-     "num": "1ב",
-     "description": "\\(|X(j\\omega)|=0\\) עבור \\(|\\omega|\\gt\\omega_{max}\\). מהו רוחב הסרט של התמרת פורייה של \\(x^2(t)\\)? להסביר.",
-     "topics": [
-      "t1",
-      "t2"
-     ],
-     "difficulty": 1
-    },
-    {
-     "num": "2א",
-     "description": "להוכיח את משפט פרסבל ל-DFT: \\(\\sum_{n=0}^{N-1}|x(n)|^2=\\tfrac1N\\sum_k|X(k)|^2\\).",
+     "num": "2",
+     "description": "",
      "topics": [
       "t6"
      ],
-     "difficulty": 2
+     "difficulty": 3
     },
     {
-     "num": "2ב",
-     "description": "\\(y(n)\\) מתקבל מהיפוך סדר הדגימות של \\(x(n)\\), כלומר \\(y(n)=x(N-1-n)\\). לחשב את \\(Y(k)\\) כפונקציה של \\(X(k)\\).",
-     "topics": [
-      "t6"
-     ],
-     "difficulty": 2
-    },
-    {
-     "num": "3א",
-     "description": "דגימה ברכבת הלמים ושחזור במסנן אידיאלי \\(H(j\\omega)=T\\,\\Pi(\\omega/\\omega_s)\\). לפתח את \\(x_r(t)\\) כפונקציה של \\(x(nT)\\) (נוסחת השחזור האידיאלי).",
-     "topics": [
-      "t3",
-      "t2"
-     ],
-     "difficulty": 2
-    },
-    {
-     "num": "3ב",
-     "description": "\\(x(t)=a\\cos(\\tfrac{\\omega_s}{2}t+\\phi)\\) (תדר שווה לחצי תדר הדגימה) נדגם ומשוחזר ומתקבל \\(x_r(t)=\\cos(\\tfrac{\\omega_s}{2}t)\\). האם ניתן לשחזר את \\((a,\\phi)\\) מתוך \\(x_r(t)\\)? להוכיח.",
+     "num": "3",
+     "description": "",
      "topics": [
       "t2",
       "t3"
      ],
-     "difficulty": 2
+     "difficulty": 3
     },
     {
      "num": "4",
-     "description": "סילוק רעש רשת 50 Hz מאות ECG: דגימה ב-200 Hz, מסנן \\(H(z)=\\tfrac{(z-a)(z-a^*)}{z^2}\\), השהיה \\(z^{-1}\\) ושחזור אידיאלי. לתכנן את \\(a\\) כך ש-\\(|G(j\\omega)|=0\\) ב-50 Hz, לחשב את \\(h(n)\\), את התגובה להלם \\(g(t)\\) של המערכת הכוללת ואת \\(G(j\\omega)\\), ולבדוק את הדרישה.",
+     "description": "",
      "topics": [
-      "t12",
       "t11",
       "t5",
+      "t2",
       "t3"
      ],
-     "difficulty": 2
+     "difficulty": 3
     }
    ]
   },
