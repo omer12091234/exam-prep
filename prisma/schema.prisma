@@ -33,6 +33,7 @@ model User {
   enrollments Enrollment[]
   times       QuestionTime[]
   gradings    Grading[]
+  planTasks   PlanTaskDone[]
   /// false until the user picked courses once (onboarding)
   onboarded   Boolean        @default(false)
 }
@@ -510,4 +511,14 @@ model RecallState {
   lastResult       Boolean?
 
   @@id([userId, recallQuestionId])
+}
+
+/// A study-plan task the user marked as done (src/lib/studyPlan.ts); key = planTaskKey().
+model PlanTaskDone {
+  userId    String   @db.Uuid
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  key       String
+  createdAt DateTime @default(now())
+
+  @@id([userId, key])
 }
