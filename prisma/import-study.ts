@@ -246,7 +246,11 @@ async function main() {
             })
           : null;
         if (seeded) {
-          // Fully transcribed since: handled like any detailed exam.
+          // Fully transcribed since: handled like any detailed exam, titled like the others.
+          await db.exam.update({
+            where: { id: seeded.id },
+            data: { title: e.title },
+          });
           detailedExams.push({
             examId: seeded.id,
             items: e.questions,

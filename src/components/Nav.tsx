@@ -16,6 +16,9 @@ export async function Nav() {
         <Link href="/" className="hover:underline">
           הקורסים שלי
         </Link>
+        <Link href="/plan" className="hover:underline">
+          תוכנית למידה
+        </Link>
         <Link href="/gradings" className="hover:underline">
           בדיקות
         </Link>
