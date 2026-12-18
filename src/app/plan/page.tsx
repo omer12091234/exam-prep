@@ -56,8 +56,9 @@ export default function PlanPage() {
     <main className="mx-auto w-full max-w-3xl p-4 sm:p-6">
       <h1 className="mb-1 text-2xl font-bold">תוכנית למידה – מועדי א׳ 2027</h1>
       <p className="mb-4 text-sm text-neutral-500">
-        עד 12.1 במקביל לסמסטר (יום חול ≈ חצי מבחן, סוף שבוע ≈ מבחן מלא). מ-13.1
-        לומדים רק למבחן הקרוב. בכל קורס מתקדמים מהקל לקשה.
+        כ-9 שעות למידה ביום. עד 12.1 בימי חול (לצד הסמסטר) – מבחן אחד ביום;
+        בשישי–שבת ובתקופת המבחנים – ימים מלאים של 2–3 מבחנים. מ-13.1 לומדים רק
+        למבחן הקרוב, ובכל קורס מתקדמים מהקל לקשה.
       </p>
       <Suspense fallback={<p className="text-neutral-500">טוען…</p>}>
         <Plan />
@@ -190,6 +191,11 @@ function Day({
         <span className="font-bold">
           {weekday} {date}
         </span>
+        {day.full && (
+          <span className="rounded bg-amber-100 px-1.5 text-xs text-amber-900 dark:bg-amber-950 dark:text-amber-200">
+            יום מלא · ~9 שעות
+          </span>
+        )}
         {isToday && (
           <span className="rounded bg-neutral-900 px-1.5 text-xs text-white dark:bg-white dark:text-black">
             {isNow ? "היום" : "הבא בתור"}
