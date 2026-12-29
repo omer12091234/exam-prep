@@ -9,13 +9,14 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   // The approval screen must not be framed by another site (clickjacking).
+  // Not "no-referrer": that sends "Origin: null" with a plain form post, which Next.js rejects.
   headers: async () => [
     {
       source: "/oauth/:path*",
       headers: [
         { key: "X-Frame-Options", value: "DENY" },
         { key: "Content-Security-Policy", value: "frame-ancestors 'none'" },
-        { key: "Referrer-Policy", value: "no-referrer" },
+        { key: "Referrer-Policy", value: "same-origin" },
       ],
     },
   ],
