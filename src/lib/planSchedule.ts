@@ -4,6 +4,13 @@
  */
 import { PLAN, type PlanDay, type PlanItem } from "@/lib/studyPlan";
 
+/** Today's date in Israel as YYYY-MM-DD. */
+export function israelToday() {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Jerusalem",
+  }).format(new Date());
+}
+
 export const PLAN_DAYS: PlanDay[] = PLAN.flatMap((s) => s.days);
 
 /** Stable id of a task: survives reordering as long as the date and exam/task stay. */

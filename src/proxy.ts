@@ -11,6 +11,11 @@ export async function proxy(request: NextRequest) {
       { status: 503, headers: { "content-type": "text/plain; charset=utf-8" } },
     );
   }
+  // The MCP link carries its own secret (src/lib/mcp/token.ts), not a session cookie. OAuth
+  // discovery must be a plain 404, so clients see that the server needs no sign-in.
+  const { pathname } = request.nextUrl;
+  if (pathname.startsWith("/api/mcp/") || pathname.startsWith("/.well-known/"))
+    return response;
   if (isDemo) return response; // no Supabase configured → local demo, no auth
   const supabase = createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,

@@ -29,12 +29,7 @@ export const COURSE: Record<
 
 const WEEKDAY = ["א׳", "ב׳", "ג׳", "ד׳", "ה׳", "ו׳", "ש׳"];
 
-/** Today's date in Israel as YYYY-MM-DD. */
-export function israelToday() {
-  return new Intl.DateTimeFormat("en-CA", {
-    timeZone: "Asia/Jerusalem",
-  }).format(new Date());
-}
+export { israelToday } from "@/lib/planSchedule";
 
 export function dayLabel(iso: string) {
   const d = new Date(`${iso}T12:00:00Z`);

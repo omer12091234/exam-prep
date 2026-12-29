@@ -34,6 +34,7 @@ model User {
   times       QuestionTime[]
   gradings    Grading[]
   planTasks   PlanTaskDone[]
+  mcpToken    McpToken?
   /// false until the user picked courses once (onboarding)
   onboarded   Boolean        @default(false)
 }
@@ -521,4 +522,16 @@ model PlanTaskDone {
   createdAt DateTime @default(now())
 
   @@id([userId, key])
+}
+
+/// Personal link that connects the user's own Claude account to the site (/api/mcp/<token>).
+/// Only a hash is stored; one link per user, a new one replaces the old.
+model McpToken {
+  userId     String    @id @db.Uuid
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash  String    @unique
+  /// May Claude also save statuses and done tasks, or only read
+  canWrite   Boolean   @default(false)
+  createdAt  DateTime  @default(now())
+  lastUsedAt DateTime?
 }
