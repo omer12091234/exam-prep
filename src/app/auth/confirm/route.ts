@@ -1,12 +1,14 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { safeNext } from "@/lib/safeNext";
 import { createClient } from "@/lib/supabase/server";
 
 /** Email-link landing (sign-up confirmation, magic link): exchanges the PKCE code for a session cookie. */
 export async function GET(request: NextRequest) {
   const code = request.nextUrl.searchParams.get("code");
-  const next = request.nextUrl.searchParams.get("next") ?? "/";
-  // Only same-site paths: "next" comes from the URL.
-  const target = next.startsWith("/") && !next.startsWith("//") ? next : "/";
+  const target = safeNext(
+    request.nextUrl.searchParams.get("next"),
+    request.nextUrl.origin,
+  );
   if (code) {
     const supabase = await createClient();
     const { error } = await supabase.auth.exchangeCodeForSession(code);

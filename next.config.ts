@@ -8,6 +8,17 @@ const codespaceOrigins = process.env.CODESPACES === "true" ? ["*.app.github.dev"
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
+  // The approval screen must not be framed by another site (clickjacking).
+  headers: async () => [
+    {
+      source: "/oauth/:path*",
+      headers: [
+        { key: "X-Frame-Options", value: "DENY" },
+        { key: "Content-Security-Policy", value: "frame-ancestors 'none'" },
+        { key: "Referrer-Policy", value: "no-referrer" },
+      ],
+    },
+  ],
   allowedDevOrigins: codespaceOrigins,
   experimental: {
     serverActions: { allowedOrigins: codespaceOrigins },

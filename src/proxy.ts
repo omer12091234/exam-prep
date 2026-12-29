@@ -11,10 +11,13 @@ export async function proxy(request: NextRequest) {
       { status: 503, headers: { "content-type": "text/plain; charset=utf-8" } },
     );
   }
-  // The MCP link carries its own secret (src/lib/mcp/token.ts), not a session cookie. OAuth
-  // discovery must be a plain 404, so clients see that the server needs no sign-in.
+  // The MCP server and its OAuth endpoints check their own bearer tokens, not a session cookie.
   const { pathname } = request.nextUrl;
-  if (pathname.startsWith("/api/mcp/") || pathname.startsWith("/.well-known/"))
+  if (
+    pathname === "/api/mcp" ||
+    pathname.startsWith("/api/oauth/") ||
+    pathname.startsWith("/.well-known/")
+  )
     return response;
   if (isDemo) return response; // no Supabase configured → local demo, no auth
   const supabase = createServerClient(
@@ -39,7 +42,9 @@ export async function proxy(request: NextRequest) {
     !data?.claims &&
     !path.startsWith("/login") &&
     !path.startsWith("/signup") &&
-    !path.startsWith("/auth")
+    !path.startsWith("/auth") &&
+    // Asks for a sign-in or a personal key by itself.
+    path !== "/oauth/authorize"
   ) {
     const url = request.nextUrl.clone();
     url.pathname = "/login";

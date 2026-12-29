@@ -4,6 +4,11 @@ import { useState } from "react";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
 import { isDemo } from "@/lib/demo";
+import { safeNext } from "@/lib/safeNext";
+
+/** Where to go after signing in (?next=, a path on this site). */
+const nextPath = () =>
+  safeNext(new URLSearchParams(location.search).get("next"), location.origin);
 
 const INPUT =
   "rounded-lg border border-neutral-300 px-3 py-2 dark:border-neutral-700 dark:bg-neutral-900";
@@ -37,17 +42,18 @@ export default function LoginPage() {
     });
     if (error) return setState("bad");
     // Full navigation so the server sees the new session cookie.
-    location.assign("/");
+    location.assign(nextPath());
   }
 
   async function magicLink() {
     if (!email) return setState("bad");
     setState("busy");
+    const next = nextPath();
     const { error } = await createClient().auth.signInWithOtp({
       email,
       options: {
         shouldCreateUser: false,
-        emailRedirectTo: `${location.origin}/auth/confirm`,
+        emailRedirectTo: `${location.origin}/auth/confirm${next === "/" ? "" : `?next=${encodeURIComponent(next)}`}`,
       },
     });
     setState(error ? "error" : "sent");

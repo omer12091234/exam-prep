@@ -35,6 +35,8 @@ model User {
   gradings    Grading[]
   planTasks   PlanTaskDone[]
   mcpToken    McpToken?
+  mcpCodes    McpCode[]
+  mcpSessions McpSession[]
   /// false until the user picked courses once (onboarding)
   onboarded   Boolean        @default(false)
 }
@@ -524,8 +526,8 @@ model PlanTaskDone {
   @@id([userId, key])
 }
 
-/// Personal link that connects the user's own Claude account to the site (/api/mcp/<token>).
-/// Only a hash is stored; one link per user, a new one replaces the old.
+/// Personal key for the MCP server (/api/mcp), sent as a bearer token or typed on the OAuth
+/// screen instead of signing in. Only a hash is stored; one per user, a new one replaces the old.
 model McpToken {
   userId     String    @id @db.Uuid
   user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
@@ -534,4 +536,36 @@ model McpToken {
   canWrite   Boolean   @default(false)
   createdAt  DateTime  @default(now())
   lastUsedAt DateTime?
+}
+
+/// One-time OAuth code: issued on /oauth/authorize, exchanged at /api/oauth/token.
+model McpCode {
+  codeHash      String   @id
+  userId        String   @db.Uuid
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  clientId      String
+  redirectUri   String
+  codeChallenge String
+  canWrite      Boolean
+  /// Approved with the personal key, so revoking the key also ends the connection
+  viaKey        Boolean
+  expiresAt     DateTime
+}
+
+/// An app connected through OAuth. Only token hashes are stored; each refresh replaces both.
+model McpSession {
+  id               String    @id @default(cuid())
+  userId           String    @db.Uuid
+  user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  clientId         String
+  accessHash       String    @unique
+  refreshHash      String    @unique
+  accessExpiresAt  DateTime
+  refreshExpiresAt DateTime
+  canWrite         Boolean
+  viaKey           Boolean
+  createdAt        DateTime  @default(now())
+  lastUsedAt       DateTime?
+
+  @@index([userId])
 }
